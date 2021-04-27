@@ -12,14 +12,14 @@
 
 #### Front-End :
 
-- [@Bernardo Martelli](https://github.com/bermarte)(Mentor)
+- [@Bernardo Martelli](https://github.com/bermarte) (Mentor)
 - [@Divya Sree]( https://github.com/Divyasree345)
 - [@Sharaf](https://github.com/sharafcs50)
 - [@Peyman Shahmari Mikaeel darehsi](https://github.com/peymanshahmarimikaeeldarehsi )
 
 #### Back-End :
 
-- [@Samir M.](https://github.com/samirm00)(Mentor)
+- [@Samir M.](https://github.com/samirm00) (Mentor)
 - [@Bernardo Martelli](https://github.com/bermarte)
 - [@Kemi](https://github.com/kemmy72 )
 - [@Brain Ketunze](https://github.com/Brainketunze )
