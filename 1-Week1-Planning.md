@@ -40,7 +40,7 @@
 - Nodemon 2.0.3
 - PostgreSQL 12
 - MongoDB 4.4
-- vsc 1.51
+- VSC 1.51
 - Postman 8.3.0
 - Heroku
 
