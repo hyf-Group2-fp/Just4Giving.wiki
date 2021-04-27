@@ -1,4 +1,4 @@
-# Project name : Just4Give
+# Project name : Just4Giving
 #### Project description: Full-Stack app use to connect the people who wants to donate goods with people in need (New comers and refugees).
 ---
 ### Authors :
