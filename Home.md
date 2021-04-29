@@ -1,8 +1,8 @@
 ## Welcome to Just4Giving
 
-### Just4Giving :
+#### Just4Giving :
 
- is an application use to connect people (giver) wants to donate goods for people (needer) in need.
+ Is an application use to connect people (giver) wants to donate goods for people (needer) in need.
 
 #### Objective :
 
