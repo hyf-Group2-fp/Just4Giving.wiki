@@ -1,10 +1,10 @@
 ## Backlog
 
-A collection of user stories.
+A collection of user stories you can choose from.
 
-## Must-Haves
+### Must-Haves
 
-> these will be the necessary user stories :
+> these are the necessary user stories :
 
 #### the application personas :
 
@@ -14,21 +14,29 @@ A collection of user stories.
 
 #### Overview of the application:
 
-- As a user (giver) I want to open the landing page to get (read) more information about it.
+- As a user (giver) I want to open the landing page to get (read) more information about the application.
 
-- As a user (needer) I want to open the landing page to get (read) more information about it.
+- As a user (needer) I want to open the landing page to get (read) more information about it the application.
 
 #### Make an account :
 
-- As a user (giver) I want to make an account so, I will be able to access the application.
+- As a user (giver) I want to make an account so, I will be able to use the application.
 
-- As a user (needer) I want to make an account so, I will be able to access the application
+- As a user (needer) I want to make an account so, I will be able to use the application.
 
 #### Use the application :
 
-- As a user (giver) I want to post information about goods I want to donate for people in need.
+- As a user (giver) I want to post information about goods I want to donate.
 
-- As a user (needer) I want to search for goods I need
+- As a user (needer) I want to search for goods I need.
+
+#### Modify Post(s) :
+
+- As a user (giver) I want to be able to modify my post(s) to make it/them more accurate.
+
+#### Delete Post(s) :
+
+- As a user (giver) I want to be able to delete my post(s) when the good(s) has/have been donated.
 
 #### Log out :
 
@@ -36,7 +44,11 @@ A collection of user stories.
 
 - As a user (needer) I want to log out to keep my account secure.
 
-## Should-Haves (if we have time)
+#### Password recovery :
+
+- As a user (giver or needer) I want to be able to access my account again , in case I forgat my password
+
+### Should-Haves (if we have time)
 
 > these will complete the user experience, but are not necessary
 
@@ -44,10 +56,14 @@ A collection of user stories.
 
 - As a user (giver or needer) I want to be able to switch the application language.
 
-## Could-Haves (if we have time)
+### Could-Haves (if we have time)
 
 > would be really cool ... if there's time
 
 #### Translator:
 
-- As a user (giver or needer) I want to be able to translate posts in a language I speak.
+- As a user (giver or needer) I want to be able to translate post(s) in a language I speak.
+
+---
+
+
