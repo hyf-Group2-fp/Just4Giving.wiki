@@ -7,7 +7,7 @@
 #### Front-End
 
 - HTML 5
-- css 3
+- CSS 3
 - BootStrap 4.6
 - JavaScript
 - React 17.0.2
