@@ -6,7 +6,7 @@
 
 #### Objective :
 
-The objective of the application is to provide a secure and save connection between the people (giver) who wants to donate goods for people(needer) in need.
+The objective of the application is to provide a secure and save connection between the people (giver) who wants to donate goods for people (needer) in need.
 
 
 
