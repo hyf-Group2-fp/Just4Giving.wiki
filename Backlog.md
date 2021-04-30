@@ -90,7 +90,7 @@ A collection of user stories you can choose from.
 
 - As a user(needer) I want to get some important addresses if I don't have internet connection.
 
-#### active status :
+#### User statistics :
 
 - As a user(potential user) I want to be able to see the list of items (a) needer(s) got so far.
 
