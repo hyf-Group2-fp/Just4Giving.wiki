@@ -6,7 +6,7 @@
 #### Project Consultants :
 - [@Dirk Jacobs]()
 - [@Anthony Meirlaen](https://github.com/Toinne)
-- [@Jan Vanbuel ]()
+- [@Jan Vanbuel ](https://github.com/jvanbuel)
 
 #### Project Owners :
 - [@Bernardo Martelli](https://github.com/bermarte)
