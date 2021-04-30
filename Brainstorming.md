@@ -1,1 +1,12 @@
-Creative and wilder Ideas ...
+### Creative and wilder Ideas ...
+
+- How do the giver and the needed get in contact?
+  - by mail & phone number
+  - Will we show the data of the users to everyone?
+
+- How will we know that the needer is really in need?
+  - Are there specific conditions or specific restrictions?
+  - Ask for proof
+  - The giver can decline or accept the donation, is up to the giver to decide and ask for more information
+
+
