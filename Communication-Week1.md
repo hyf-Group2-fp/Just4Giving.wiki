@@ -1,6 +1,6 @@
 ## Week 1 25/04/2021 - 01/05/2021
 
-#### Monday 26/04/2021 Teams meeting (Just4Giving app)
+#### Monday 26/04/2021 Team meeting (Just4Giving app)
 
 ---
 
