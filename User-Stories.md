@@ -63,7 +63,7 @@
   - confirm password [mandatory]
   - approve the agreement[mandatory]
 
-    > the story will be done when the user fill all the necessary information then click on the `Submit`.
+  > the story will be done when the user fill all the necessary information then click on the `Submit`.
 
 ##### Sign up needer :
 
@@ -79,7 +79,7 @@
   - description about him self[mandatory] min[50 words]
   - approve the agreement[mandatory]
 
-    > the story will be done when the user fill all the necessary information then click on the `Submit`.
+  > the story will be done when the user fill all the necessary information then click on the `Submit`.
 
 #### Security
 
@@ -131,15 +131,15 @@
 
   - As a needer I want to be able to see all categories. `Front-End` `Back-End`
 
-  > the story will be done when the user sees a list of categories.
+    > the story will be done when the user sees a list of categories.
 
   - As a needer I want to select a category. `Front-End` `Back-End`
 
-  > the user story will be done when the user selected a category.
+    > the user story will be done when the user selected a category.
 
   - As a needer I want to see a list of objects from the selected category. `Front-End`
 
-  > the user story will be done when the user got a list of objects.
+    > the user story will be done when the user got a list of objects.
 
 - As a needer I want to be able to select one item.
 
@@ -151,4 +151,4 @@
 
 - As a user I want to contact the giver to get the item I need .
 
-> the story will be done when the needer contact the giver.
+  > the story will be done when the needer contact the giver.
