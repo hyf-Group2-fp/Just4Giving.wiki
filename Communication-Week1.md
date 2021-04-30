@@ -1,5 +1,7 @@
 ## Week 1 25/04/2021 - 01/05/2021
 
+---
+
 #### Monday 26/04/2021 Teams meeting (Just4Giving app)
 
 ---
@@ -73,7 +75,10 @@
 - use Wiki to organize all your project
 
 ---
+
 #### Brain Storming Thursday 29/04/2021
+
+---
 
 ##### city :
 
