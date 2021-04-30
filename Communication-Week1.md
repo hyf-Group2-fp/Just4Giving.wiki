@@ -1,20 +1,29 @@
 ## Week 1 25/04/2021 - 01/05/2021
 
-#### Monday 26/04/2021 Team meeting (Just4Giving app)
+#### Monday 26/04/2021 Teams meeting (Just4Giving app)
 
 ---
 
-- Landing page : it is important to include sign in , sign up.
+##### Landing page :
+
+- it is important to include sign in , sign up.
 
 - some information about the app and how people can help , who are the users (people in need).
 
 - it can includes also latest items without any giver personal information.
 
+#### Sign in :
+
 - is important to sign in in order to contact the user (giver) more privacy!! some people are really serious.
 
-- about their privacy . it is more secure and it will be better for the app to have more users .
+- it is more secure and it will be better for the app to have more users .
 
-- for the language section it is very good idea , but we can put it down on the user stories if we have time we will do it!!
+##### Languages section :
+
+- it is very good idea , but we can put it down on the user stories if we have time we will do it!!
+
+##### Main goal :
+
 - our main goal should be a working app , that app is not easy it will take a lot of time.
 
 ##### UX/UI :
@@ -44,14 +53,23 @@
 ---
 
 - Do more brainstorming, pop up some crazy ideas and then later make them concrete.
+
 - Write down every thought, idea of the persona (interview the user).
+
 - Maybe narrowing the target? not too abroad.
-- If the target is old people then you should have bigger font , bigger UI
-- Think more about the different categories Clothes , (food maybe not a good idea )
+
+- If the target is old people then you should have bigger font , bigger UI.
+
+- Think more about the different categories Clothes , (food maybe not a good idea).
+
 - Categories are fixed or the user can add more categories ??
+
 - The logo is good, the solidarity feel is appears from the logo but maybe the font could be smaller.
-- make different logo versions , the logo need to be good even for very small size 16 px (normal small logo )
+
+- make different logo versions , the logo need to be good even for very small size 16 px (normal small logo).
+
 - Think also about geo-location, take the address.
+
 - use Wiki to organize all your project
 
 ---
