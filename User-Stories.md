@@ -122,6 +122,19 @@
 
 > the story is done when the post has been created. `Front-End` `Back-End`
 
+###### edit a post :
+
+- As a giver I want to be able to edit a post to change some information about the post: `Back-End` `Front-End`
+
+ > the story will be done when the post is updated.
+
+###### delete a post :
+
+- As a giver I want to be able to delete a post because the posted item is already taken: `Back-End` `Front-End`
+
+> the story will be done when the post is deleted.
+
+
 ##### needer
 
 ###### search an object:
