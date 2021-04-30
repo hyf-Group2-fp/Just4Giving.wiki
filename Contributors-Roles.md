@@ -4,9 +4,9 @@
 ### Authors :
 
 #### Project Consultants :
-- [@Dirk Jacobs]()
+- [@Dirk Jacobs](https://github.com/dirk-jacobs)
 - [@Anthony Meirlaen](https://github.com/Toinne)
-- [@Jan Vanbuel ](https://github.com/jvanbuel)
+- [@Jan Vanbuel](https://github.com/jvanbuel)
 
 #### Project Owners :
 - [@Bernardo Martelli](https://github.com/bermarte)
