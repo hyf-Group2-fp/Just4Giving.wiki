@@ -10,7 +10,7 @@ A collection of user stories you can choose from.
 
 - user (giver) I want to donate object(s), that I am no longer using to the people in need.
 
-- user (needer) I want to search for object(s) I need .
+- user (needer) I want to search for object(s) I need.
 
 #### Overview of the application:
 
@@ -23,6 +23,8 @@ A collection of user stories you can choose from.
 - As a user (giver) I want to make an account so, I will be able to use the application.
 
 - As a user (needer) I want to make an account so, I will be able to use the application.
+
+- As A user (needer) I must agree to the terms and conditions of the application to prove that I am in need.
 
 #### Use the application :
 
@@ -80,8 +82,16 @@ A collection of user stories you can choose from.
 
 #### Distance :
 
-- As a user I want to be able to know the precise distance.
+- As a user(needer) I want to be able to know the precise distance.
 
-- As a user I want to know how far is the item from where I am.
+- As a user(needer) I want to know how far is the item from where I am.
+
+- As a user(needer) I want to get some important addresses if I don't have internet connection.
+
+- As a user(new user) I want to be able to see the list of items (a) needer(s) got so far.
+
+- As a user(new user) I want to be able to see the list of items (a) giver(s) donated so far.
+
+
 
 ---
