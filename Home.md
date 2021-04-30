@@ -2,13 +2,11 @@
 
 #### Just4Giving :
 
- Is an application use to connect people (giver) wants to donate goods for people (needer) in need.
+ Is an application used to connect people (giver) who wants to donate goods with people (needer) in need.
 
 #### Objective :
 
-The objective of the application is to provide a secure and save connection between the people (giver) who wants to donate goods for people (needer) in need.
-
-
+The objective of the application is to provide a secure and reliable connection between giver and needer.
 
 
 
