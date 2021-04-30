@@ -80,7 +80,7 @@
 
 ---
 
-##### city :
+##### City :
 
 - Brussels , the capital , it has more migrants. central of Belgium , more refugees , new comers.
 - Antwerp
