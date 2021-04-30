@@ -10,7 +10,6 @@
 - [Registration](#Registration)
 - [Security](#Security)
 - [Profile-page](Profile page)
-  - [user](#user)
   - [giver](#giver)
   - [needer](#needer)
 
