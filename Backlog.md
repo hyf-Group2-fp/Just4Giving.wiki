@@ -78,4 +78,10 @@ A collection of user stories you can choose from.
 
 - As a user (giver or needer) I want to be able to translate post(s) in a language I speak.
 
+#### Distance :
+
+- As a user I want to be able to know the precise distance.
+
+- As a user I want to know how far is the item from where I am.
+
 ---
