@@ -16,7 +16,7 @@ A collection of user stories you can choose from.
 
 - As a user (giver) I want to open the landing page to get (read) more information about the application.
 
-- As a user (needer) I want to open the landing page to get (read) more information about it the application.
+- As a user (needer) I want to open the landing page to get (read) more information about the application.
 
 #### Make an account :
 
@@ -28,11 +28,11 @@ A collection of user stories you can choose from.
 
 - As a user (giver) I want to post information about goods I want to donate.
 
-- As a user (needer) I want to search for goods I need.
+- As a user (needer) I want to search for good(s) I need.
 
-#### Modify Post(s) :
+#### Edit Post(s) :
 
-- As a user (giver) I want to be able to modify my post(s) to make it/them more accurate.
+- As a user (giver) I want to be able to edit my post(s) to make it/them more accurate.
 
 #### Delete Post(s) :
 
@@ -44,17 +44,31 @@ A collection of user stories you can choose from.
 
 - As a user (needer) I want to log out to keep my account secure.
 
-#### Password recovery :
+#### Password recovery or change:
 
-- As a user (giver or needer) I want to be able to access my account again , in case I forgat my password
+- As a user (giver or needer) I want to be able to access my account again , in case I forgot my password.
+
+- I want to be able to change my password.
 
 ### Should-Haves (if we have time)
 
 > these will complete the user experience, but are not necessary
 
-#### Switch languages:
+#### Switch languages :
 
 - As a user (giver or needer) I want to be able to switch the application language.
+
+#### Profile Image :
+
+- As a user (giver & needer) I want to be able to add an image for my account profile.
+
+#### Favorite Items list :
+
+- AS a user (needer) I want to be able to add good(s) to my favorite items.
+
+#### Delete Account :
+
+- As a user (giver & needer) I want to be able to delete my account.
 
 ### Could-Haves (if we have time)
 
@@ -65,5 +79,3 @@ A collection of user stories you can choose from.
 - As a user (giver or needer) I want to be able to translate post(s) in a language I speak.
 
 ---
-
-
