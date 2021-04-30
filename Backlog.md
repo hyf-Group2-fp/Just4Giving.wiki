@@ -26,17 +26,17 @@ A collection of user stories you can choose from.
 
 - As A user (needer) I must agree to the terms and conditions of the application to prove that I am in need.
 
-#### Use the application :
+#### Use the application:
 
 - As a user (giver) I want to post information about goods I want to donate.
 
 - As a user (needer) I want to search for good(s) I need.
 
-#### Edit Post(s) :
+#### Edit Post(s):
 
 - As a user (giver) I want to be able to edit my post(s) to make it/them more accurate.
 
-#### Delete Post(s) :
+#### Delete Post(s):
 
 - As a user (giver) I want to be able to delete my post(s) when the good(s) has/have been donated.
 
@@ -48,29 +48,33 @@ A collection of user stories you can choose from.
 
 #### Password recovery or change:
 
-- As a user (giver or needer) I want to be able to access my account again , in case I forgot my password.
+- As a user (giver or needer) I want to be able to access my account again, in case I forgot my password.
 
 - I want to be able to change my password.
 
+---
+
 ### Should-Haves (if we have time)
 
-> these will complete the user experience, but are not necessary
+> these will complete the user experience but are not necessary
 
-#### Switch languages :
+#### Switch languages:
 
 - As a user (giver or needer) I want to be able to switch the application language.
 
-#### Profile Image :
+#### Profile Image:
 
 - As a user (giver & needer) I want to be able to add an image for my account profile.
 
-#### Favorite Items list :
+#### Favorite Items list:
 
-- AS a user (needer) I want to be able to add good(s) to my favorite items.
+- AS a user (needer) I want to be able to add good(s) to my favourite items.
 
 #### Delete Account :
 
 - As a user (giver & needer) I want to be able to delete my account.
+
+---
 
 ### Could-Haves (if we have time)
 
@@ -82,19 +86,19 @@ A collection of user stories you can choose from.
 
 #### Distance :
 
-- As a user(needer) I want to be able to know the precise distance.
+- As a user (needer) I want to be able to know the precise distance.
 
-- As a user(needer) I want to know how far is the item from where I am.
+- As a user (needer) I want to know how far is the item from where I am.
 
-#### Off-line service :
+#### Off-line service:
 
-- As a user(needer) I want to get some important addresses if I don't have internet connection.
+- As a user (needer) I want to get some important addresses if I don't have an internet connection.
 
-#### User statistics :
+#### User statistics:
 
-- As a user(potential user) I want to be able to see the list of items (a) needer(s) got so far.
+- As a user (potential user) I want to be able to see the list of items (a) needer(s) got so far.
 
-- As a user(potential user) I want to be able to see the list of items (a) giver(s) donated so far.
+- As a user (potential user) I want to be able to see the list of items (a) giver(s) donated so far.
 
 
 
