@@ -12,7 +12,7 @@
 
 - it can includes also latest items without any giver personal information.
 
-#### Sign in :
+##### Sign in :
 
 - is important to sign in in order to contact the user (giver) more privacy!! some people are really serious.
 
@@ -30,11 +30,11 @@
 
 - it is up to you `Anisya` , but it is really a great idea to have a wireframe or sketch for the app , it is cheap and easy to create and it will help us to see the final design , give some suggestions. (note: you can use our ideas in the Figma file and organize them if you think they are useful).
 
-#### Front-End :
+##### Front-End :
 
 - you can decide the technology you would like to use , but since you don't have a good experience with React and since `Bermarte` and I not working on the front-end ,it will be difficult to use it ,   better to use Vanilla JavaScript. `Bermarte` will be mentoring the front-end and in case you blocked `Samir` will be helping too.
 
-#### back-end :
+##### back-end :
 
 - sure we will use node.js , express . it shouldn't be a problem.
 
@@ -42,7 +42,7 @@
 
 - `Samir` will do the database and will be mentoring the back-end.
 
-#### DevOps :
+##### DevOps :
 
 - we will deploy on Heroku , `Samir` will be responsible for testing and continuous deployment.
 
