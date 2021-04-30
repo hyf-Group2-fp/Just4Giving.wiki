@@ -9,7 +9,7 @@
 - [Landing-page](#Landing_page)
 - [Registration](#Registration)
 - [Security](#Security)
-- [Profile-page](Profile page)
+- [Profile-page](Profile_page)
   - [giver](#giver)
   - [needer](#needer)
 
