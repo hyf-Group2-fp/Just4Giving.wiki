@@ -3,6 +3,11 @@
 ---
 ### Authors :
 
+#### Project Consultants :
+- [@Dirk Jacobs]()
+- [@Anthony Meirlaen](https://github.com/Toinne)
+- [@Jan Vanbuel ]()
+
 #### Project Owners :
 - [@Bernardo Martelli](https://github.com/bermarte)
 - [@Samir M.](https://github.com/samirm00)
