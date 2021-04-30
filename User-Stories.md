@@ -6,7 +6,7 @@
 
 ### Table of contents :
 
-- [Landing-page](#Landing page)
+- [Landing-page](#Landing_page)
 - [Registration](#Registration)
 - [Security](#Security)
 - [Profile-page](Profile page)
