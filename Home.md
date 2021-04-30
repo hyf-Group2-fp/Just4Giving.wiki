@@ -6,7 +6,7 @@
 
 #### Objective :
 
-The objective of the application is to provide a secure and reliable connection between giver and needer.
+The objective of the application is to provide a secure and reliable connection between the giver and the needer.
 
 
 
