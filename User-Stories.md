@@ -29,7 +29,7 @@
 
 ##### giver
 
-- AS a user (giver) I want to sign up to create an account :
+- As a user (giver) I want to sign up to create an account :
 
   > it will be done, when the sign up page is done! `Front-End`.
 
@@ -39,7 +39,7 @@
 
 ##### needer
 
-- AS a user (needer) I want to sign up to create an account :
+- As a user (needer) I want to sign up to create an account :
 
   > it will be done, when the sign up page is done! `Front-End`.
 
