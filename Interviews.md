@@ -19,7 +19,7 @@ Interviews ...
 - do you like to be contacted by email or phone ?
 - are you comfortable about showing your giving statistic (number of items you have give )
 - do you prefer to donate to a certain category (under 18 - over 65) 
-- are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location(like city , street only) and then the needer only will be able to contact you and get more detailed  geo-location info ?
+- are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location (like city , street only) and then the needer only will be able to contact you and get more detailed  geo-location info ?
 #### needer :
 - are you comfortable about sharing your needing statistic (number of items you have received )
-- 
+- what will be the best and easy way to prove you are in need.
