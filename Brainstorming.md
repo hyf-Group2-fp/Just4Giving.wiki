@@ -12,5 +12,8 @@
 - Show to the potential user the results of the interactions between givers and needers
   - we want to show the results of this application (is this application been useful, are there any donations done?)
 
+- Would make sense to collect money to solve a particularly difficult situation of a needer?
+  - then it would be mandatory to make everything (or almost everything) public, all data and results should be visible 
+
 
 
