@@ -66,7 +66,7 @@ Heidi:
 - You need to be able to spot frauds (how will you know that this person is really in need?)
 ```
 
- #### Giver:
+ #### Needer:
 - Would you like to be able to see a video presentation of the giver?
 - What do you expect from this application?
 - How could the giver know that the needer is really in need?
@@ -84,7 +84,7 @@ Anthony:
 - What would you add to this application?
 - What problems should this application try to solve?
 
-#### Needer:
+#### Giver:
 - Would you like to be able to add a video presentation to your profile?
 - What do you expect from this application?
 - What would you add to this application?
