@@ -43,6 +43,15 @@ Interviews ...
 ---
 ## Bermarte
 
+ #### General:
+*"For giving"* sounds a bit like *"forgiving"* when used in spoken language    
+- What is the precise meaning?
+- Is *"Just for giving"*? a part of a non-complete sentence?   
+  A Few examples are:    
+  - The soldiers could arrest you *just for giving* me something to eat   
+  - And if you rat me out, I framed my psych prof *just for giving* me a b-minus    
+  - Easy to cultivate, the bearded irises, do not require particular cares, *just* some attention, *for giving* the maximum    
+
  #### Giver:
 - Would you like to be able to see a video presentation of the giver?
 - What do you expect from this application?
