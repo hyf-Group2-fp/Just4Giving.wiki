@@ -59,6 +59,12 @@ to me *for giving* could imply that something is meant to be passed on rather th
 But like with your first two examples it can also be less positive.    
 Sounding like *forgiving* could be a good thing, without the *just*.
 ```    
+- Do you have any suggestions for us?
+```
+Heidi:
+- Search for the organization called Moders voor moeders https://moedersvoormoeders.be/
+- You need to be able to spot frauds (how will you know that this person is really in need?)
+```
 
  #### Giver:
 - Would you like to be able to see a video presentation of the giver?
@@ -69,7 +75,8 @@ Anthony:
 - Asking a user nicely to confirm that would already be a first step. That will deter a lot of people from signing up.
 - You can also make what to person got so far from others public.
 - The city of Ghent has a system of an “UiTPAS met kansentarief” that organisations use. https://bit.ly/3ePGuTv)
-- You can also limit signup with a specific unique code, one that you hand out to people or that organisations can hand out.
+- You can also limit signup with a specific unique code,    
+  one that you hand out to people or that organisations can hand out.
 - You could print that code on posters also, etc
 ```
 - What would you add to this application?
