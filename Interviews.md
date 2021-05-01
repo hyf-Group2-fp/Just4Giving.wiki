@@ -44,16 +44,16 @@ Interviews ...
 ## Bermarte
 
 ## Needer:
-- Would you like to be able to add a video - presentation to your profile?
+- Would you like to be able to add a video presentation to your profile?
 - What do you expect from this application?
 - What would you add to this application?
 - Would you like to be able to save your search results?
 - What problems should this application try to solve?
 
 ## Giver:
-- Would you like to be able to see a video - presentation of the giver?
+- Would you like to be able to see a video presentation of the giver?
 - What do you expect from this application?
-- How could the donor know that the needer is really in need?
+- How could the giver know that the needer is really in need?
 - What would you add to this application?
 - What problems should this application try to solve?
  
