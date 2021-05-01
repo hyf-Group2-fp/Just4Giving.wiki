@@ -106,3 +106,22 @@ Anthony:
 
 - Will you be comfortable to use our app to surf for items you are in need of?
 - Is it suitable or convenient for you to contact and get in touch with the donor of the item(s) you need? 
+
+---
+## Peyman 
+
+
+#### Giver:
+- what kind of user interface do you like to our app?
+- our app may will request acces to your local files to upload images ,how you feel about it?
+- what is you perferance to chooseing you addres in our app (on map or type addres)?
+- what is you suggustion to us to make usefull app?
+- What kind of communication do you prefer to have with the needer (with phone, chat,message ... )?
+
+#### Needer:
+- as a needer what is your suggesstion to our app?
+- Do you like your products to be personalized or not?
+- Do you perfer login and sigh in in our app or not?
+- how do you like to get addres(on google map or written?
+- What kind of communication do you prefer to have with the needer (with phone, chat,message ... )?
+---
