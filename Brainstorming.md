@@ -4,16 +4,16 @@
   - by mail & phone number
   - Will we show the data of the users to everyone?
 
-- How will we know that the needer is really in need?
-  - Are there specific conditions or specific restrictions?
-  - Ask for proof
+- How will we know that the needer is really in need? Are there specific conditions or specific restrictions?
+  - Ask for a proof
   - The giver can decline or accept the donation, is up to the giver to decide and ask for more information
 
 - Show to the potential user the results of the interactions between givers and needers
   - we want to show the results of this application (is this application been useful, are there any donations done?)
 
 - Would it make sense to collect money to solve a particularly difficult situation of a needer?
-  - then it would be mandatory to make everything (or almost everything) public, all data and results should be visible 
+  - then it would be mandatory to make everything (or almost everything) public, all data and results should be visible
 
-
+- The needed could create a post where it's explained what he/she needs
+  - the giver could read the post and contact the needer
 
