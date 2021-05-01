@@ -17,7 +17,7 @@ Interviews ...
 - what features you would like to have in Just4Giving application ?
 #### giver :
 - do you like to be contacted by email or phone ?
-- are you comfortable about showing your giving statistic (number of items you have give )
+- are you comfortable about showing your giving statistic (number of items you have given)
 - do you prefer to donate to a certain category (under 18 - over 65) 
 - are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location (like city , street only) and then the needer only will be able to contact you and get more detailed  geo-location info ?
 #### needer :
