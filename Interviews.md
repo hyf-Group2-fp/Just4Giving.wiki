@@ -65,4 +65,19 @@ Interviews ...
 - What would you add to this application?
 - Would you like to be able to save your search results?
 - What problems should this application try to solve?
- 
+
+---
+
+## Kemi
+
+#### Giver:
+
+- Will you like to use our Just4Giving App as a medium to donate to the needy?
+- What would you like to donate or give-away?
+- How likely or often are you donate towards this cause?
+- Did you perceive using Just4Giving App as an opportunity to make difference in life of people and also to help people in need?
+
+#### Needer:
+
+- Will you be comfortable to use our app to surf for items you are in need of?
+- Is it suitable or convenient for you to contact and get in touch with the donor of the item(s) you need? 
