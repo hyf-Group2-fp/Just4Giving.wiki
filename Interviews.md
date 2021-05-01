@@ -75,7 +75,10 @@ No, I don't want to send my personal picture to the giver, my profile's picture 
 - What do you expect from this application?
 ```
 Mamé:
-The needer should easily access the stuff he/she wants and the givers should be happy with the outcome of the donation, they should be happy to share their goods.
+- The needer should easily access the stuff he/she wants and the givers should be happy with the outcome of the donation, they should be happy to share their goods.
+- Needer and Giver should be able to chat
+- Needer and Giver should be able to write messages without leaving the application
+- Needers and Givers should be able to post comments on posts (this is an extra feature to add once everything is done)
 ```
 - How could the giver know that the needer is really in need?
 ```
@@ -101,7 +104,7 @@ The giver can give the stuff that they don't use and the needer can use this stu
 ```
 
 #### Giver:
-- Would you like to be able to see a video presentation of the giver's profile?
+- Would you like to be able to see a video presentation of the needer's profile?
 - What do you expect from this application?
 - What would you add to this application?
 - Would you like to be able to save your search results?
