@@ -18,13 +18,13 @@ Interviews ...
 
 #### Giver:
 - Do you like to be contacted by email or phone?
-- Are you comfortable about showing your giving statistic (number of items you have given)
-- Do you prefer to donate to a certain age group (under 18 - over 65)
+- Are you comfortable about showing your giving statistic (number of items you have given)?
+- Do you prefer to donate to a certain age group or certain category (under 18 - over 65)(children, women,...)?
 - Are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location (like city, street only) and then the needer only will be able to contact you and get more detailed geo-location info?
 
 #### Needer:
-- Are you comfortable sharing your needing statistics (number of items you have received)
-- what will be the best and easiest way to prove you are in need.
+- Are you comfortable sharing your needing statistics (number of items you have received)?
+- what will be the best and easiest way to prove you are in need?
 
 ---
 
