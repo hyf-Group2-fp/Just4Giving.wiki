@@ -53,7 +53,7 @@ Interviews ...
 ## Giver:
 - Would you like to be able to see a video - presentation of the giver?
 - What do you expect from this application?
-- How could the donor know that the needer really needs?
+- How could the donor know that the needer is really in need?
 - What would you add to this application?
 - What problems should this application try to solve?
  
