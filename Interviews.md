@@ -48,10 +48,12 @@ Interviews ...
 - What do you expect from this application?
 - What would you add to this application?
 - Would you like to be able to save your search results?
+- What problems should this application try to solve?
 
 ## Giver:
 - Would you like to be able to see a video - presentation of the giver?
 - What do you expect from this application?
 - How could the donor know that the needer really needs?
 - What would you add to this application?
+- What problems should this application try to solve?
  
