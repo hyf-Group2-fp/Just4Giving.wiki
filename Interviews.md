@@ -54,10 +54,10 @@ Interviews ...
 
 ```
 Evan:    
-*here is a basket of fruit, it's just for giving not for eating*   
-to me *for giving* could imply that something is meant to be passed on rather than kept.    
+'here is a basket of fruit, it's just for giving not for eating'   
+to me 'for giving' could imply that something is meant to be passed on rather than kept.    
 But like with your first two examples it can also be less positive.    
-Sounding like *forgiving* could be a good thing, without the *just*.
+Sounding like 'forgiving' could be a good thing, without the 'just'.
 ```    
 - Do you have any suggestions for us?
 ```
