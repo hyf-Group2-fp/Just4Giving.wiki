@@ -14,6 +14,12 @@
 - Would it make sense to collect money to solve a particularly difficult situation of a needer?
   - then it would be mandatory to make everything (or almost everything) public, all data and results should be visible
 
-- The needed could create a post where it's explained what he/she needs
-  - the giver could read the post and contact the needer
+- The needer could create a post where it's explained what he/she needs (needed)
+  - the giver could read the post and contact the needed
+
+- The needer could create a post where it's explained what he/she needs (needed) but the need is more complex and must be split into milestones
+  - different givers could read the post and contact the needed, maybe making donations or making small contributions
+
+- The needer might ask for a service and not an object, perhaps he/she needs help with the bureaucracy or wants to practice the language 
+
 
