@@ -90,6 +90,9 @@ Anthony:
 - You could print that code on posters also, etc
 ```
 - What would you add to this application?
+```
+the communication between the 2 parts should happen very smooth after the agreement is done (the giver accept to make the donation to the needed) it would be nice to give the opportunity to chat in private (but in 6 weeks time it's hard to implement this feature)
+```
 - What problems should this application try to solve?
 
 #### Giver:
