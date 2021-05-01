@@ -14,7 +14,7 @@ Samir
 
 - what come to your mind when you hear about Just4Giving ?
 - what features you would like to have in Just4Giving application ?
-giver :statistics (how many items you have given already
+giver :
 - do you like to be contacted by email or phone ?
 - are you comfortable about showing your giving statistic (number of items you have give )
 - do you prefer to donate to a certain category (under 18 - over 65) 
