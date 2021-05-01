@@ -68,8 +68,14 @@ Heidi:
 
  #### Needer:
 - Would you like to be able to post a video presentation of yourself to the giver?
-```No, I don't want to send my personal picture to the giver, my profile's picture is enough to go further with the communication, or I would just add my avatar
+```
+Mame
+No, I don't want to send my personal picture to the giver, my profile's picture is enough to go further with the communication, or I would just add my avatar or something else```
 - What do you expect from this application?
+```
+Mame
+The needer should easily access the stuff he/she wants and the givers should be happy with the outcome of the donation, they should be happy to share their goods.
+```
 - How could the giver know that the needer is really in need?
 ```
 Anthony:    
