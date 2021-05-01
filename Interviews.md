@@ -77,8 +77,8 @@ No, I don't want to send my personal picture to the giver, my profile's picture 
 Mamé:
 - The needer should easily access the stuff he/she wants and the givers should be happy with the outcome of the donation, they should be happy to share their goods.
 - Needer and Giver should be able to chat
-- Needer and Giver should be able to write messages without leaving the application
-- Needers and Givers should be able to post comments on posts (this is an extra feature to add once everything is done)
+- The needer should be able to write messages without leaving the application
+- Needers should be able to post comments on posts (this is an extra feature to add once everything is done)
 ```
 - How could the giver know that the needer is really in need?
 ```
@@ -95,19 +95,25 @@ Anthony:
 - What would you add to this application?
 ```
 Mamé:
-the communication between the 2 parties should happen very smooth after the agreement is done (the giver accept to make the donation to the needed) it would be nice to give the opportunity to chat in private (but in 6 weeks time it's hard to implement this feature)
+- The communication between the 2 parties should happen very smooth after the agreement is done (the giver accept to make the donation to the needed) it would be nice to give the opportunity to chat in private (but in 6 weeks time it's hard to implement this feature)
 ```
 - What problems should this application try to solve?
 ```
 Mamé:
 The giver can give the stuff that they don't use and the needer can use this stuff without paying
 ```
+- Would you like to be able to save your search results?
 
 #### Giver:
 - Would you like to be able to see a video presentation of the needer's profile?
 - What do you expect from this application?
 - What would you add to this application?
-- Would you like to be able to save your search results?
+```
+Mamé:
+- Needer and Giver should be able to chat
+- A Giver should be able to write messages without leaving the application
+- Givers should be able to post comments on posts (this is an extra feature to add once everything is done)
+```
 - What problems should this application try to solve?
 
 ---
