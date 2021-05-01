@@ -9,7 +9,7 @@
   - Ask for proof
   - The giver can decline or accept the donation, is up to the giver to decide and ask for more information
 
-- Show to the potential user the results of the interactions between givers and users
+- Show to the potential user the results of the interactions between givers and needers
   - we want to show the results of this application (is this application been useful, are there any donations done?)
 
 
