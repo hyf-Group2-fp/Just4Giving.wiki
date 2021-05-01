@@ -7,3 +7,18 @@ Interviews ...
 - 3) Would you like to chat with the needer or do you think that is not required?
 - 4) As a needer, do you want to know the condition of the item or it does not really matter since it is free?
 - 5) As a needer, would you like to disclose your personal information or circumstances to clarify to the giver why you are more deserving of the item?
+
+---
+
+Samir 
+
+- what come to your mind when you hear about Just4Giving ?
+- what features you would like to have in Just4Giving application ?
+giver :statistics (how many items you have given already
+- do you like to be contacted by email or phone ?
+- are you comfortable about showing your giving statistic (number of items you have give )
+- do you prefer to donate to a certain category (under 18 - over 65) 
+- are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location(like city , street only) and then the needer only will be able to contact you and get more detailed  geo-location info ?
+needer :
+- are you comfortable about sharing your needing statistic (number of items you have received )
+- 
