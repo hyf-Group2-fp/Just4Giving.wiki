@@ -44,8 +44,8 @@ Interviews ...
 ## Bermarte
 
  #### General:
-*"For giving"* sounds a bit like *"forgiving"* when used in spoken language    
-- What is the precise meaning?
+*"For giving"* sounds like *"forgiving"* when used in spoken language    
+- Does it have a precise meaning or is it something that is questionable?
 - Is *"Just for giving"*? a part of a non-complete sentence?   
   A Few examples are:    
   - The soldiers could arrest you *just for giving* me something to eat   
