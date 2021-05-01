@@ -13,18 +13,18 @@ Interviews ...
 ## Samir 
 
 
-- what comes to your mind when you hear about Just4Giving?
-- what features you would like to have in the Just4Giving application?
+- What comes to your mind when you hear about Just4Giving?
+- What features would you like to have in the Just4Giving application?
 
 #### giver:
-- do you like to be contacted by email or phone?
-- are you comfortable about showing your giving statistic (number of items you have given)
-- do you prefer to donate to a certain category (under 18 - over 65) 
-- are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location (like city, street only) and then the needer only will be able to contact you and get more detailed geo-location info?
+- Do you like to be contacted by email or phone?
+- Are you comfortable about showing your giving statistic (number of items you have given)
+- Do you prefer to donate to a certain age group (under 18 - over 65)
+- Are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location (like city, street only) and then the needer only will be able to contact you and get more detailed geo-location info?
 
 #### needer:
-- are you comfortable about sharing your needing statistic (number of items you have received )
-- what will be the best and easy way to prove you are in need.
+- Are you comfortable sharing your needing statistics (number of items you have received)
+- what will be the best and easiest way to prove you are in need.
 
 ---
 
@@ -43,14 +43,14 @@ Interviews ...
 ---
 ## Bermarte
 
-## Needer:
+ #### Needer:
 - Would you like to be able to add a video presentation to your profile?
 - What do you expect from this application?
 - What would you add to this application?
 - Would you like to be able to save your search results?
 - What problems should this application try to solve?
 
-## Giver:
+ #### Giver:
 - Would you like to be able to see a video presentation of the giver?
 - What do you expect from this application?
 - How could the giver know that the needer is really in need?
