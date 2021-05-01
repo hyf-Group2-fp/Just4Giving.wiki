@@ -50,12 +50,28 @@ Interviews ...
   A Few examples are:    
   - The soldiers could arrest you *just for giving* me something to eat   
   - And if you rat me out, I framed my psych prof *just for giving* me a b-minus    
-  - Easy to cultivate, the bearded irises, do not require particular cares, *just* some attention, *for giving* the maximum    
+  - Easy to cultivate, the bearded irises, do not require particular cares, *just* some attention, *for giving* the maximum
+
+```
+Evan:    
+*here is a basket of fruit, it's just for giving not for eating*   
+to me *for giving* could imply that something is meant to be passed on rather than kept.    
+But like with your first two examples it can also be less positive.    
+Sounding like *forgiving* could be a good thing, without the *just*.
+```    
 
  #### Giver:
 - Would you like to be able to see a video presentation of the giver?
 - What do you expect from this application?
 - How could the giver know that the needer is really in need?
+```
+Anthony:    
+- Asking a user nicely to confirm that would already be a first step. That will deter a lot of people from signing up.
+- You can also make what to person got so far from others public.
+- The city of Ghent has a system of an “UiTPAS met kansentarief” that organisations use. https://bit.ly/3ePGuTv)
+- You can also limit signup with a specific unique code, one that you hand out to people or that organisations can hand out.
+- You could print that code on posters also, etc
+```
 - What would you add to this application?
 - What problems should this application try to solve?
 
