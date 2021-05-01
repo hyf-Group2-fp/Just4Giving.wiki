@@ -39,3 +39,10 @@ Interviews ...
 - Do you want to have a section on the website for posting your needs?
 
 ---
+## Bermarte
+
+- Would you like to be able to add a video - presentation to your profile?
+- What do you expect from this application?
+- How could the donor know that the needer really needs?
+- What would you add to this question?
+- Do you want to save your search results? 
