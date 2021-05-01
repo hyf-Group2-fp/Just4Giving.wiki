@@ -146,7 +146,24 @@ Mamé:
 #### Needer:
 - as a needer what is your suggesstion to our app?
 - Do you like your products to be personalized or not?
-- Do you perfer login and sigh in in our app or not?
+- Do you perfer login and sign in in our app or not?
 - how do you like to get addres(on google map or written?
 - What kind of communication do you prefer to have with the needer (with phone, chat,message ... )?
 ---
+
+## Anisya
+
+#### Giver:
+- Does the email confirmation enough to let you know that your post is registered?
+-  Do you think it's necessary to see the picture from the needer?
+
+
+#### Needer:
+- Do you want to pick your stuff via an organization to feel safe?
+-  Do you think it's necessary to see the picture from the giver?
+
+#### General:
+- When and where do you think someone would use this app?
+- What would keep you from using this app?
+- Do you trust this kind of app?
+- Which kind of color do you think will suit this kind of app? vibrant color? pastel? monochrome? or any suggestion?
