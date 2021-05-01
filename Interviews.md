@@ -13,7 +13,7 @@ Interviews ...
 ## Samir 
 
 
-- What comes to your mind when you hear about Just4Giving?
+- What comes to your mind when you hear Just4Giving?
 - What features would you like to have in the Just4Giving application?
 
 #### Giver:
