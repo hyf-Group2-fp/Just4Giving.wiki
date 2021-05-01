@@ -72,9 +72,11 @@ Heidi:
 - How could the giver know that the needer is really in need?
 ```
 Anthony:    
-- Asking a user nicely to confirm that would already be a first step. That will deter a lot of people from signing up.
+- Asking a user nicely to confirm that would already be a first step.
+  That will deter a lot of people from signing up.
 - You can also make what to person got so far from others public.
-- The city of Ghent has a system of an “UiTPAS met kansentarief” that organisations use. https://bit.ly/3ePGuTv)
+- The city of Ghent has a system of an "UiTPAS met kansentarief" that organisations use.
+  https://bit.ly/3ePGuTv       
 - You can also limit signup with a specific unique code,    
   one that you hand out to people or that organisations can hand out.
 - You could print that code on posters also, etc
