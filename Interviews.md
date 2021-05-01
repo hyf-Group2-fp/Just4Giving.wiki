@@ -91,12 +91,15 @@ Anthony:
 ```
 - What would you add to this application?
 ```
-the communication between the 2 parts should happen very smooth after the agreement is done (the giver accept to make the donation to the needed) it would be nice to give the opportunity to chat in private (but in 6 weeks time it's hard to implement this feature)
+the communication between the 2 parties should happen very smooth after the agreement is done (the giver accept to make the donation to the needed) it would be nice to give the opportunity to chat in private (but in 6 weeks time it's hard to implement this feature)
 ```
 - What problems should this application try to solve?
+```
+The giver can give the stuff that they don't use and the needer can use this stuff without paying
+```
 
 #### Giver:
-- Would you like to be able to add a video presentation to your profile?
+- Would you like to be able to see a video presentation of the giver's profile?
 - What do you expect from this application?
 - What would you add to this application?
 - Would you like to be able to save your search results?
