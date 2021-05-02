@@ -33,7 +33,7 @@ Heidi:
 
 #### the application has mainly two users:
 
-##### `Giver`: who want to donate or give an object.
+##### `Giver`: who wants to donate or give an object.
 
 ##### `Needer`: who need an object.
 
@@ -41,57 +41,124 @@ Heidi:
 
 #### Giver:
 
-10- is it okay for you to fill up a detailed description of the item you want to give, or do you think a photo is sufficient?
-
+10- Is it okay for you to fill up a detailed description of the item you want to give, or do you think a photo is sufficient?
+```
+Divya:
+- I want to post a description of the condition of the item also with the photo.
+```
 11- Do you want to know who you are giving the item to or it does not really matter?
-
+```
+Divya:
+- I would like to know my donations are going to the needer person.
+```
 12- Would you like to chat with the needer or do you think that is not required?
+```
+Divya:
+- A little chat with the needer would be nice.
+```
 
 13- Do you like to be contacted by email or phone?
+```
+Divya:
+- Email.
+```
 
 14- Are you comfortable about showing your giving statistic (number of items you have given)?
+```
+Divya:
+- No.
+```
 
 15- Do you prefer to donate to a certain age group or certain category (under 18 - over 65)(children, women,...)?
+```
+Divya:
+- No.
+```
 
 16- Are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location (like city, street only) and then the needer only will be able to contact you and get more detailed geo-location info?
 
+```
+Divya:
+- No.
+```
+
 17- Would you like to disclose your street address to the website?
+
+```
+Divya:
+- No
+```
 
 18- What kind of items you are able to donate?
 
+```
+Divya:
+- Cloths and baby items.
+```
+
 19- Do you want to help the needer person in any other way than donating items?
 
+
 20- Will you like to use our Just4Giving App as a medium to donate to the needy?
+```
+Divya:
+- Yes.
+```
 
 ```
 Heidi:
 - Normally I bring my things to the kringloopwinkel.
 ```
 
-21- What would you like to donate or give-away?
+21- What would you like to donate or give away?
 
 ```
 Heidi:
 - Clothes, pottery
 ```
-
-22- How likely or often are you donate towards this cause?
+```
+Divya:
+- Clothes and Baby items.
+```
+22- How likely or often are you to donate towards this cause?
 
 ```
 - It depends, not on a regular basis.
 ```
+```
+Divya:
+- Once a year.
+```
+23- Did you perceive using the Just4Giving App as an opportunity to make difference in the life of people and also to help people in need?
 
-23- Did you perceive using Just4Giving App as an opportunity to make difference in life of people and also to help people in need?
 
-24- what kind of user interface do you like to our app?
+24- what kind of user interface do you like for our app?
 
-25- our app may will request access to your local files to upload images ,how you feel about it?
+```
+Divya:
+- Simple and easy to use.
+```
 
-26- what is you preference to choosing you address in our app (on map or type address)?
+25- our app may request access to your local files to upload images, how you feel about it?
+```
+Divya:
+- It's ok.
+```
 
-27- what is you suggestions to us to make useful app?
+26- what is your preference for choosing you to address in our app (on map or type address)?
+```
+Divya:
+- Typing the address.
+```
 
-28- What kind of communication do you prefer to have with the needer (with phone, chat,message ... )?
+27- what is your suggestions to us to make a useful app?
+
+
+28- What kind of communication do you prefer to have with the needer (with the phone, chat, message ... )?
+```
+Divya:
+- Chat.
+```
 
 29- Would you like to be able to see a video presentation of the needer's profile?
 
@@ -100,7 +167,10 @@ Heidi:
 - It's dangerous because it could be considered racist but on the other hand,
   it would be nice to establish a relationship with the needer.
 ```
-
+```
+Divya:
+- No.
+```
 30- What do you expect from this application?
 
 ```
@@ -119,6 +189,7 @@ Mamé:
 - A Giver should be able to write messages without leaving the application
 - Givers should be able to post comments on posts (this is an extra feature to add once everything is done)
 ```
+```
 
 32- What problems should this application try to solve?
 
@@ -127,31 +198,42 @@ Heidi:
 - It's about exchanging things, for example:
   you need a drilling machine and you want to borrow it or to use it,
   you want to use it for a while but you don't want to buy it.
-  This applies to several objects like goods for babies, tools etc...
+  This applies to several objects like goods for babies, tools, etc...
 
 ```
 
-33- what kind of user interface do you like to our app?
 
-34- our app may will request acces to your local files to upload images ,how you feel about it?
+33- Does the email confirmation enough to let you know that your post is registered?
+```
+Divya:
+- No.
+```
 
-35- what is you perferance to chooseing you addres in our app (on map or type addres)?
+34- Do you think it's necessary to see the picture from the needer?
+```
+Divya:
+- Yes, I would like to see the needer.
+```
 
-36- what is you suggustion to us to make usefull app?
+35- As a giver would you like to disclose the conditions of the items you are donating?
+```
+Divya:
+- Yes.
+```
 
-37- What kind of communication do you prefer to have with the needer (with phone, chat,message ... )?
+36- Do you have in mind a certain category of people and living conditions that you would prefer donating your items to?
+```
+Divya:
+- No.
+```
 
-38- Does the email confirmation enough to let you know that your post is registered?
+37- Would you like this specific information to be published on our website?
 
-39- Do you think it's necessary to see the picture from the needer?
-
-40- As a giver would you like to disclose the conditions of the items you are donating?
-
-41- Do you have in mind a certain category of people and living conditions that you would prefer donating your items to?
-
-42- Would you like this specific information to be published on our website?
-
-43- Are you comfortable sharing your personal contact information with the receiver?
+38- Are you comfortable sharing your personal contact information with the receiver?
+```
+Divya:
+- e-mail is okay.
+```
 
 ---
 
