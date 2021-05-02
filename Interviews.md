@@ -106,9 +106,20 @@ The giver can give the stuff that they don't use and the needer can use this stu
 
 #### Giver:
 - Would you like to be able to see a video presentation of the needer's profile?
+```
+Heidi:
+- It's dangerous because it could be considered racist, but on the other hand, it would be nice to establish a relationship with the needer. 
+```
 - What do you expect from this application?
+```
+Heidi:
+I don't know anything about it because it's not common for me to use these devices, I can't compare it with other similar applications.
+``
 - What would you add to this application?
 ```
+Heidi:
+- Adding pictures of the goods is useful, especially if there are problems with the language
+
 Mamé:
 - Needer and Giver should be able to chat
 - A Giver should be able to write messages without leaving the application
