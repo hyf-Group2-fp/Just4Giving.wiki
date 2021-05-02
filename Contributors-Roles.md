@@ -3,7 +3,7 @@
 ---
 ### Authors :
 
-#### Project Consultants :
+#### Project Coaches :
 - [@Dirk Jacobs](https://github.com/dirk-jacobs)
 - [@Anthony Meirlaen](https://github.com/Toinne)
 - [@Jan Vanbuel](https://github.com/jvanbuel)
