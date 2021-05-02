@@ -80,6 +80,16 @@
 
   > the story will be done when the user fill all the necessary information then click on the `Submit`.
 
+##### Convert
+
+- As a Needer I want to become a Giver:
+
+  > this story will be done when Needer can convert the account to a Giver by filling in the required extra information.
+
+- As a Giver I want to become a Needer
+
+   > this story will be done when Giver can convert the account to a Needer by filling in the required extra information.
+
 #### Security
 
 ##### Sign in :
