@@ -167,3 +167,22 @@ Mamé:
 - What would keep you from using this app?
 - Do you trust this kind of app?
 - Which kind of color do you think will suit this kind of app? vibrant color? pastel? monochrome? or any suggestion?
+
+## Brain
+
+#### Giver:
+- As a giver would you like to disclose the conditions of the items you are donating?
+- Do you have in mind a certain category of people and living conditions that you would prefer donating your items to?
+- Would you like these specific information to be publish on our website?  
+- Are you comfortable sharing your personal contact information with the receiver?
+
+
+#### Needer:
+- What does Just4Giving application means to you?
+- What suggestions do you have in mind to help us improve on our application? 
+- Would like your personal contact information to be shared with the giver?
+- Would it be possible to write a short story explaining why you should be considered to get the item?
+- Do you have a means of picking up the donated items or would you like it delivered to your address?
+
+---
+
