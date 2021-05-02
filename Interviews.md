@@ -168,6 +168,8 @@ Mamé:
 - Do you trust this kind of app?
 - Which kind of color do you think will suit this kind of app? vibrant color? pastel? monochrome? or any suggestion?
 
+---
+
 ## Brain
 
 #### Giver:
