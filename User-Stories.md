@@ -49,30 +49,30 @@
 
 #### Registration
 
-##### Sign up giver :
+##### Sign up Giver :
 
 - As a user I want to create an account:
 
   - first name [Mandatory]
   - last name [Mandatory]
   - valid email [mandatory]
-  - phone number [mandatory]
+  - phone number [optional]
   - address[mandatory]
+    - street
   - password [mandatory]
   - confirm password [mandatory]
   - approve the agreement[mandatory]
 
   > the story will be done when the user fill all the necessary information then click on the `Submit`.
 
-##### Sign up needer :
+##### Sign up Needer :
 
 - As a user I want to create an account:
 
   - first name [Mandatory]
   - last name [Mandatory]
   - valid email [mandatory]
-  - phone number [mandatory]
-  - address[mandatory]
+  - phone number [optional]
   - password [mandatory]
   - confirm password [mandatory]
   - description about him self[mandatory] min[50 words]
