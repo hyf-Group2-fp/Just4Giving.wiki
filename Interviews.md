@@ -347,3 +347,271 @@ Heidi:
 32- Do you have a means of picking up the donated items or would you like them delivered to your address?
 
 ---
+## A survey about this application was conducted by Google Form and the following results were obtained
+
+---
+- what kind of device normally do u use ?
+```
+cellphone: 75%
+pc: 0%
+tablet: 0%
+laptop: 12.5%
+both laptop and cellphone: 12.5%
+```
+--- 
+- what kind of apps do you like to use?
+```
+ios app: 37.5%
+android app: 37.5%
+web app: 12.5%
+both web apps and android apps:
+```
+--- 
+- What kind of interface is attractive to you?
+```
+simple: 50%
+many options: 12.5%
+more graphic elements:25%
+less graphic: 12.5%
+```
+--- 
+- what kind of login do you prefer?
+```
+register with phone number: 0%
+user name and password: 50%
+log in with google account: 25%
+log in with facebook account: 0%
+without log in: 12.5%
+Google or Facebook: 12.5%
+```
+--- 
+- how do you prefer to share your location?
+```
+pin on google map: 50%
+written addres: 37.5%
+I prefer not to share my address: 12.5%
+```
+--- 
+- What kind of communication do you prefer to have in app?
+```
+live chat: 62.5%
+message: 25%
+phone call: 0%
+Mail: 12.5%
+```
+--- 
+- do you have other perferance name to our app?
+```
+* No, but maybe you can do a more specific description beneath the title
+* 4giv
+* Get4Free
+* Give Or Take
+* Nop
+```
+--- 
+- What features do you expect from our app?
+```
+* Giving something for free
+* Categories of items
+* An effective way to find what's available on the platform 
+(categories, search function), a way to make sure I'm not donating
+ to people who're just going to sell it, and a way keep my privacy
+(eg, not giving my address)
+
+* See a list of people's needs, have the opportunity to chat directly
+```
+--- 
+- What comes to your mind when you hear `Just4Giving`?
+```
+* I think I have to give something
+* Forgiving someone
+* Forgiving or for giving?
+* Who/what are we forgiving?
+* A place that's for help
+```
+--- 
+- is it okay for you to fill up a detailed description of the item you want to give, or do you think a photo is sufficient?
+```
+* I think a photo is even better, because it is more descriptive of the state
+* I think it's better the photo and description
+* Description needed
+* It's better to give the description and condition of the item.
+* Photo should be enough,
+* Yes, like that people will know the real status of the item to give
+```
+--- 
+- as a doner do you want to know who you are giving the item to or it does not really matter?
+
+```
+yes: 50%
+no : 50%
+
+* I don't want to know who, I wanna make
+sure someone's not making a profit on
+the items I'm giving a way
+```
+--- 
+- Are you comfortable about showing your giving statistic (number of items you have given)?
+```
+yes: 71%
+no: 29%
+```
+--- 
+- Do you prefer to donate to a certain age group or certain category (under 18 - over 65)(children, women,...)?
+```
+yes: 40%
+no: 60%
+```
+--- 
+- Are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location (like city, street only) and then the needer only will be able to contact you and get more detailed geo-location info?
+```
+* Better contacted privately
+* General
+* General geo location
+* General information, I don't want the exact address of my house on the internet
+* i do not like never have to give my address, general geo location is fine
+* only general geo location 
+
+```
+--- 
+- Would you like to disclose your street address to the website?
+```
+yes: 28.6%
+no: 71.4%
+```
+--- 
+- What kind of items you are able to donate?
+```
+* Clothing, shoes, electronics,...
+* Clothes, toys, electronics
+* Clothes, shoes, bags, furnitures, sport equipment, toys, books.
+* Household items, clothes, shoes etc
+* Stuff I upgraded, if I buy a new keyboard I can give the old one away
+, coffee maker as well, some furniture sometimes
+* Clothes, electric and electronic artefacts
+```
+--- 
+- Do you want to help the needer person in any other way than donating items?
+```
+* No
+* Also financial donations
+* If it's possible why not
+```
+---
+- Will you like to use our Just4Giving App as a medium to donate to the needy?
+```
+yes: 100%
+no: 0%
+```
+---
+- How likely or often are you donate towards this cause?
+```
+* 1/week
+* Not really often
+* Approximately 3-4 times/year
+* between 1 and 6 times a year, I also tend to give a lot of stuff in good 
+  condition away when moving to a new appartment
+* Monthly
+```
+---
+- Did you perceive using Just4Giving App as an opportunity to make difference in life of people and also to help people in need?
+```
+* yes
+* yes 
+* I see it more as a more ethical way to get rid of stuff that 
+is it good condition but i do not need any more
+* I think it might be a good opportunity to give a second use to thing that  i do not need
+
+```
+---
+- our app may will request access to your local files to upload images ,how you feel about it?
+```
+* No problem
+* It's ok
+* It's okay
+* Ok
+* No problem, as long as it's justified
+* If it's a safety access, no problem
+```
+---
+- would you like to disclose your personal information or circumstances to clarify to the giver why you are more deserving of the item?
+```
+yes: 33%
+no:  67%
+```
+---
+- do you want to know the condition of the item or it does not really matter since it is free?
+
+```
+yes: 100%
+no:  0%
+```
+---
+- Are you comfortable sharing your needing statistics (number of items you have received)?
+```
+no: 50%
+yes: 50%
+
+* Depends if my profile on the app can
+easily be linked to social network profile
+and/or the real me. If it can't be linked,
+no problem
+```
+---
+- what will be the best and easiest way to prove you are in need?
+
+```
+* Just by saying it.
+* Source of income
+* An explanation of my situation and also could be a picture showing the need
+```
+---
+- As a needer do you want to post your situation on a website?
+
+```
+yes: 25%
+no:  75%
+```
+---
+- Are you receiving help from other organizations?
+```
+yes: 50%
+no:  50%
+```
+---
+- Do you want to have a section on the website for posting your needs?
+```
+* No
+* Why not
+* Yes
+* Yes
+```
+---
+- Will you be comfortable to use our app to surf for items you are in need of?
+```
+yes: 100%
+no:  0%
+```
+---
+- Is it suitable or convenient for you to contact and get in touch with the donor of the item(s) you need?
+```
+yes: 75%
+no:  25%
+```
+---
+- Do you like your products to be personalized
+```
+yes: 66%
+no:  34%
+```
+---
+- hat is your other suggestions to our app?
+```
+* Become user friendly and simple app.
+* Good idea.
+* Would be nice create a community, people will get to know better 
+  and feel more comfortable in both side the giver and receiver
+```
+---
+
+
