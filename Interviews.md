@@ -108,13 +108,14 @@ The giver can give the stuff that they don't use and the needer can use this stu
 - Would you like to be able to see a video presentation of the needer's profile?
 ```
 Heidi:
-- It's dangerous because it could be considered racist, but on the other hand, it would be nice to establish a relationship with the needer. 
+- It's dangerous because it could be considered racist but on the other hand,
+  it would be nice to establish a relationship with the needer. 
 ```
 - What do you expect from this application?
 ```
 Heidi:
-I don't know anything about it because it's not common for me to use these devices, I can't compare it with other similar applications.
-``
+- I don't know anything about it because it's not common for me to use these devices, I can't compare it with other similar applications.
+```
 - What would you add to this application?
 ```
 Heidi:
@@ -126,7 +127,14 @@ Mamé:
 - Givers should be able to post comments on posts (this is an extra feature to add once everything is done)
 ```
 - What problems should this application try to solve?
+```
+Heidi:
+- It's about exchanging things, for example: 
+  you need a drilling machine and you want to borrow it or to use it,
+  you want to use it for a while but you don't want to buy it.
+  This applies to several objects like goods for babies, tools etc...
 
+```
 ---
 
 ## Kemi
