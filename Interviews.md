@@ -1,8 +1,8 @@
-## Interviews
+# Interviews
 
-### the application `Just4Giving`.
+## the application `Just4Giving`.
 
-#### General:
+### General:
 
 1- _"For giving"_ sounds like _"forgiving"_ when used in spoken language
 
@@ -39,7 +39,7 @@ Heidi:
 
 ---
 
-###### Giver:
+#### Giver:
 
 10- is it okay for you to fill up a detailed description of the item you want to give, or do you think a photo is sufficient?
 
@@ -155,7 +155,7 @@ Heidi:
 
 ---
 
-###### Needer:
+#### Needer:
 
 1- would you like to disclose your personal information or circumstances to clarify to the giver why you are more deserving of the item?
 
