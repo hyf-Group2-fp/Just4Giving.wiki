@@ -103,6 +103,13 @@ Mamé:
 The giver can give the stuff that they don't use and the needer can use this stuff without paying
 ```
 - Would you like to be able to save your search results?
+```
+Heidi:
+- Of your own searched items? Maybe if you are logged in and the others can't see it.
+  But it could be useful to see if anyone is taking advantage of this system.
+  Let's say that one could not post more than 5 things he/she needs, but this implies
+  that the needed can post a message with what he/she needs
+```
 
 #### Giver:
 - Would you like to be able to see a video presentation of the needer's profile?
@@ -142,9 +149,20 @@ Heidi:
 #### Giver:
 
 - Will you like to use our Just4Giving App as a medium to donate to the needy?
-- What would you like to donate or give-away?
+```
+Heidi:
+- Normally I bring my things to the kringloopwinkel.
+```
+- What would you like to donate or give away?
+```
+Heidi:
+- Clothes, pottery
+```
 - How likely or often are you donate towards this cause?
-- Did you perceive using Just4Giving App as an opportunity to make difference in life of people and also to help people in need?
+```
+- It depends, not on a regular basis.
+```
+- Did you perceive using Just4Giving App as an opportunity to make difference in the life of people and also to help people in need?
 
 #### Needer:
 
@@ -163,11 +181,11 @@ Heidi:
 - What kind of communication do you prefer to have with the needer (with phone, chat,message ... )?
 
 #### Needer:
-- as a needer what is your suggesstion to our app?
+- as a needer what is your suggestion for our app?
 - Do you like your products to be personalized or not?
-- Do you perfer login and sign in in our app or not?
-- how do you like to get addres(on google map or written?
-- What kind of communication do you prefer to have with the needer (with phone, chat,message ... )?
+- Do you prefer to log in and sign in to our app or not?
+- how do you like to get an address(on google map or written?
+- What kind of communication do you prefer to have with the needer (with the phone, chat, message ... )?
 ---
 
 ## Anisya
@@ -194,7 +212,7 @@ Heidi:
 #### Giver:
 - As a giver would you like to disclose the conditions of the items you are donating?
 - Do you have in mind a certain category of people and living conditions that you would prefer donating your items to?
-- Would you like these specific information to be publish on our website?  
+- Would you like this specific information to be published on our website?  
 - Are you comfortable sharing your personal contact information with the receiver?
 
 
@@ -203,7 +221,7 @@ Heidi:
 - What suggestions do you have in mind to help us improve on our application? 
 - Would like your personal contact information to be shared with the giver?
 - Would it be possible to write a short story explaining why you should be considered to get the item?
-- Do you have a means of picking up the donated items or would you like it delivered to your address?
+- Do you have a means of picking up the donated items or would you like them delivered to your address?
 
 ---
 
