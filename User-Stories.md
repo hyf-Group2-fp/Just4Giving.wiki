@@ -155,12 +155,13 @@
 
 - As a needer I want to be able to select one item.
 
-  > the story will be done when the needer select an item.
+  > the story will be done when the needer select an item and is redirect to the information about the item.
 
-- As a needer I want to get all information about the selected item.
+- As a needer I want to contact the giver to get the item I need.
 
-  > the story will be done when the needer are shown.
+  > The story will be done when the needer can press a button to "claim the item". This will send an email to giver with the information of the needer. 
 
-- As a user I want to contact the giver to get the item I need .
+- As a needer I want to connect with the giver to get the item I need.
 
-  > the story will be done when the needer contact the giver.
+  > The story will be done when the needer indicate that he is open to a chat with the Giver when "claiming the item".
+
