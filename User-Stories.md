@@ -163,5 +163,5 @@
 
 - As a needer I want to connect with the giver to get the item I need.
 
-  > The story will be done when the needer indicate that he is open to a chat with the Giver when "claiming the item".
+  > The story will be done when the needer can optionally indicate that he is open to a chat with the Giver when "claiming the item".
 
