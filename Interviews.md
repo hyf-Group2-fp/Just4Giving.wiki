@@ -189,7 +189,7 @@ Mamé:
 - A Giver should be able to write messages without leaving the application
 - Givers should be able to post comments on posts (this is an extra feature to add once everything is done)
 ```
-```
+
 
 32- What problems should this application try to solve?
 
