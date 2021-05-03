@@ -57,7 +57,7 @@ Divya:
 - I want to post a description of the condition of the item also with the photo.
 ```
 
-11- Do you want to know who you are giving the item to or it does not really matter?
+11- Do you want to know who you are giving the item to or does it really matter?
 
 ```
 Divya:
