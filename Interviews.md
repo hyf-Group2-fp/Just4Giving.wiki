@@ -9,42 +9,42 @@
 - Does it have a precise meaning or is it something that is questionable?
 - Is _"Just for giving"_? a part of a non-complete sentence?  
   A Few examples are:
-  - The soldiers could arrest you _just for giving_ me something to eat
-  - And if you rat me out, I framed my psych prof _just for giving_ me a b-minus
-  - Easy to cultivate, the bearded irises, do not require particular cares, _just_ some attention, _for giving_ the maximum
+  - The soldiers could arrest you _just for giving_ me something to eat.
+  - And if you rat me out, I framed my psych prof _just for giving_ me a b-minus.
+  - Easy to cultivate, the bearded irises, do not require particular cares, _just_ some attention, _for giving_ the maximum.
 
 ```
 Evan:
-'here is a basket of fruit, it's just for giving not for eating'
-to me 'for giving' could imply that something is meant to be passed on rather than kept.
-But like with your first two examples it can also be less positive.
-Sounding like 'forgiving' could be a good thing, without the 'just'.
+'here is a basket of fruit, it's just for giving not for eating'.
+To me 'for giving' could imply that something is meant to be passed on, rather than kept.
+But like with your first two examples it can also be less positive,
+sounding like 'forgiving' could be a good thing, without the 'just'.
 ```
 
 2- Do you have any suggestions for us?
 
 ```
 Heidi:
-- Search for the organization called Moders voor moeders https://moedersvoormoeders.be/
-- You need to be able to spot frauds (how will you know that this person is really in need?)
+- Search for the organization called Moders voor moeders. https://moedersvoormoeders.be/
+- You need to be able to spot frauds (how will you know that this person is really in need?).
 ```
 
-3- What comes to your mind when you hear `Just4Giving`.
+3- What comes to your mind when you hear `Just4Giving`?
 
 ```
 Luc:
-- I think I have to give something
-- Forgiving someone
+- I think I have to give something.
+- Forgiving someone.
 - Forgiving or for giving?
 - Who/what are we forgiving?
-- A place that's for help
+- A place that's for help.
 ```
 
 #### the application has mainly two users:
 
-##### `Giver`: who wants to donate or give an object.
+##### `Giver`: the one who wants to donate an object.
 
-##### `Needer`: who need an object.
+##### `Needer`: the one who needs an object.
 
 ---
 
@@ -75,7 +75,7 @@ Divya:
 
 ```
 Divya:
-- Email.
+- By email.
 ```
 
 14- Are you comfortable about showing your giving statistic (number of items you have given)?
@@ -85,7 +85,7 @@ Divya:
 - No.
 ```
 
-15- Do you prefer to donate to a certain age group or certain category (under 18 - over 65)(children, women,...)?
+15- Do you prefer to donate to a certain age group or certain category (under 18 - over 65, children, women, ...)?
 
 ```
 Divya:
@@ -106,7 +106,7 @@ Divya:
 - No
 ```
 
-18- What kind of items you are able to donate?
+18- What kind of items are you able to donate?
 
 ```
 Divya:
@@ -117,7 +117,8 @@ Divya:
 
 ```
 Daniel:
-- I prefer to donate, some objects like furniture, clothes, but if it is possible and necessary, I may able to donate money as well
+- I prefer to donate, some objects like furniture, clothes.
+  But if it is possible and necessary, I may be able to donate money as well.
 ```
 
 20- Will you like to use our Just4Giving App as a medium to donate to the needy?
@@ -136,7 +137,7 @@ Heidi:
 
 ```
 Heidi:
-- Clothes, pottery
+- Clothes, pottery.
 ```
 
 ```
@@ -155,7 +156,7 @@ Divya:
 - Once a year.
 ```
 
-23- Did you perceive using the Just4Giving App as an opportunity to make difference in the life of people and also to help people in need?
+23- Do you perceive the use of the Just4Giving App as an opportunity to make a difference in people's lives and also to help people in need? 
 
 ```
 Nicolas:
@@ -163,35 +164,35 @@ Nicolas:
 
 ```
 
-24- what kind of user interface do you like for our app?
+24- What kind of user interface do you like for our app?
 
 ```
 Divya:
 - Simple and easy to use.
 ```
 
-25- our app may request access to your local files to upload images, how you feel about it?
+25- Our app may request access to your local files to upload images, how do you feel about it?
 
 ```
 Divya:
 - It's ok.
 ```
 
-26- what is your preference for choosing you to address in our app (on map or type address)?
+26- What is your preference between choosing a location on the map or typing the address?
 
 ```
 Divya:
 - Typing the address.
 ```
 
-27- what is your suggestions to us to make a useful app?
+27- What is your suggestions to us to make a useful app?
 
 ```
 Julie:
-- stylish and simple t use and also secure the personal info.
+- Stylish and simple to use and also protecting your personal information.
 ```
 
-28- What kind of communication do you prefer to have with the needer (with the phone, chat, message ... )?
+28- What kind of communication do you prefer to have with the needer (with the phone, chat, message ...)?
 
 ```
 Divya:
@@ -215,18 +216,19 @@ Divya:
 
 ```
 Heidi:
-- I don't know anything about it because it's not common for me to use these devices, I can't compare it with other similar applications.
+- I don't know anything about it because it's not common for me to use these devices,
+  I can't compare it with other similar applications.
 ```
 
 31- What would you add to this application?
 
 ```
 Heidi:
-- Adding pictures of the goods is useful, especially if there are problems with the language
+- Adding pictures of the goods is useful, especially if there are problems with the language.
 
 Mamé:
-- Needer and Giver should be able to chat
-- A Giver should be able to write messages without leaving the application
+- Needer and Giver should be able to chat.
+- A Giver should be able to write messages without leaving the application.
 - Givers should be able to post comments on posts (this is an extra feature to add once everything is done)
 ```
 
@@ -235,41 +237,41 @@ Mamé:
 ```
 Heidi:
 - It's about exchanging things, for example:
-  you need a drilling machine and you want to borrow it or to use it,
+  you need a drilling machine and you want to borrow it or to be able to use it,
   you want to use it for a while but you don't want to buy it.
   This applies to several objects like goods for babies, tools, etc...
 
 ```
 
-33- Does the email confirmation enough to let you know that your post is registered?
+33- Is the confirmation email enough to let you know that your post is registered? 
 
 ```
 Divya:
 - No.
 ```
 
-34- Do you think it's necessary to see the picture from the needer?
+34- Do you think it's necessary to see the picture of the needer?
 
 ```
 Divya:
 - Yes, I would like to see the needer.
 ```
 
-35- As a giver would you like to disclose the conditions of the items you are donating?
+35- As a giver, would you like to disclose the conditions of the items you are donating?
 
 ```
 Divya:
 - Yes.
 ```
 
-36- Do you have in mind a certain category of people and living conditions that you would prefer donating your items to?
+36- Do you have in mind a certain category of people and living conditions to which you would prefer to donate your items?
 
 ```
 Divya:
 - No.
 ```
 
-37- Would you like this specific information to be published on our website?
+37- Do you want specific information published on our website?
 
 ```
 Jerome:
@@ -280,21 +282,21 @@ Jerome:
 
 ```
 Divya:
-- e-mail is okay.
+- E-mail is okay.
 ```
 
 ---
 
 #### Needer:
 
-1- would you like to disclose your personal information or circumstances to clarify to the giver why you are more deserving of the item?
+1- Would you like to disclose your personal information or circumstances to clarify to the giver why you are more deserving of the item?
 
 ```
 Francois:
 - I just want general information about the needer, to be sure he is in need.
 ```
 
-2- do you want to know the condition of the item or it does not really matter since it is free?
+2- Do you want to know the condition of the item or it does not really matter since it is free?
 
 ```
 Helena: 
@@ -305,22 +307,22 @@ Helena:
 
 ```
 Kareem:
-- I am not really comfortable about sharing my needing statistics, maybe just the responsible of the application can keep these statistics.
+- I don't feel very comfortable sharing my necessary stats, maybe only the application manager can keep these. 
 
 ```
 
-4- what will be the best and easiest way to prove you are in need?
+4- What will be the best and easiest way to prove you are in need?
 
 ```
 Josephine: 
-- maybe just by saying that or maybe the source of income.
+- Maybe just saying this or maybe stating what the source of income is. 
 ```
 
 5- As a needer do you want to post your situation on a website?
 
 ```
 Ronald: 
-- maybe just a small description about my situation on my profile.
+- Maybe just a small description of my situation on my profile.
 ```
 
 6- Are you receiving help from other organizations?
@@ -334,10 +336,10 @@ Nidal :
 
 ```
 Sara:
-- That is really interesting , but the giver or the responsible for the application should know about the real needer and the fake needer.
+- This is really interesting, but the giver or application manager should be able to distinguish true needer from false one. 
 ```
 
-8- Will you be comfortable to use our app to surf for items you are in need of?
+8- Will you feel comfortable using our app to search for the items you need? 
 
 ```
 Paul:
@@ -351,11 +353,11 @@ John:
 - It will be a great opportunity to meet people who support the humanitarian aspect.
 ```
 
-10- as a needer what is your suggestions to our app?
+10- As a needer what is your suggestions for our app?
 
 ```
 Rana:
-- I think it wil be great if it is simple and I can search quickly for the items I need.
+- I think it will be great if it's simple and I can quickly search for the items I need.
 ```
 
 11- Do you like your products to be personalized or not?
@@ -365,18 +367,18 @@ Ilona:
 - No.
 ```
 
-12- Do you prefer login and sigh in in our app or not?
+12- Do you prefer to log in and access our app or not? 
 
 ```
 Ahmad:
-- yes, other wise it won't be secure.
+- Yes, other wise it won't be secure.
 ```
 
-13- how do you like to get address(on google map or written)?
+13- How would you like to get the address, do you prefer it on google map or written?
 
 ```
 Mustafa:
-- on a map it will be easier, but both are ok.
+- On a map it will be easier, but both are ok.
 ```
 
 14- What kind of communication do you prefer to have with the giver (with phone, chat,message ... )?
