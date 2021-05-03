@@ -605,7 +605,7 @@ yes: 66%
 no:  34%
 ```
 ---
-- hat is your other suggestions to our app?
+- what is your other suggestions to our app?
 ```
 * Become user friendly and simple app.
 * Good idea.
