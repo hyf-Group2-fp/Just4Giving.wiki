@@ -189,7 +189,7 @@ Divya:
 
 ```
 Julie:
-- Stylish and simple to use and also protecting your personal information.
+- Stylish, simple to use and also protecting your personal information.
 ```
 
 28- What kind of communication do you prefer to have with the needer (with the phone, chat, message ...)?
@@ -300,7 +300,7 @@ Francois:
 
 ```
 Helena: 
-- It will be really nice, if I could know the condition of the item.
+- It will be really nice if I could know the condition of the item.
 ```
 
 3- Are you comfortable sharing your needing statistics (number of items you have received)?
@@ -308,7 +308,6 @@ Helena:
 ```
 Kareem:
 - I don't feel very comfortable sharing my necessary stats, maybe only the application manager can keep these. 
-
 ```
 
 4- What will be the best and easiest way to prove you are in need?
@@ -336,7 +335,7 @@ Nidal :
 
 ```
 Sara:
-- This is really interesting, but the giver or application manager should be able to distinguish true needer from false one. 
+- This is really interesting, but the giver or application manager should be able to distinguish a true needer from a false one. 
 ```
 
 8- Will you feel comfortable using our app to search for the items you need? 
@@ -371,38 +370,40 @@ Ilona:
 
 ```
 Ahmad:
-- Yes, other wise it won't be secure.
+- Yes, otherwise it won't be secure.
 ```
 
 13- How would you like to get the address, do you prefer it on google map or written?
 
 ```
 Mustafa:
-- On a map it will be easier, but both are ok.
+- On a map, it will be easier, but both are ok.
 ```
 
-14- What kind of communication do you prefer to have with the giver (with phone, chat,message ... )?
+14- What kind of communication do you prefer to have with the giver (with the phone, chat, message ...)?
 
 ```
 Lara:
-- Phone call much easier , maybe email too.
+- With a phone call, it's much easier, maybe also using email.
 ```
 
 15- Would you like to be able to post a video presentation of yourself to the giver?
 
 ```
 Mamé:
-No, I don't want to send my personal picture to the giver, my profile's picture is enough to go further with the communication, or I would just add my avatar or something else
+No, I don't want to send my personal picture to the giver, my profile's picture is enough to go further with the communication,
+or I would just add an avatar or something else like that.
 ```
 
 16- What do you expect from this application?
 
 ```
 Mamé:
-- The needer should easily access the stuff he/she wants and the givers should be happy with the outcome of the donation, they should be happy to share their goods.
-- Needer and Giver should be able to chat
-- The needer should be able to write messages without leaving the application
-- Needers should be able to post comments on posts (this is an extra feature to add once everything is done)
+- The needer should easily access the stuff he/she wants and the givers should be happy with the outcome of the donation,
+  they should be happy to share their goods.
+- Needer and Giver should be able to chat.
+- The needer should be able to write messages without leaving the application.
+- Needers should be able to post comments on posts (this is an extra feature to add once everything is done).
 ```
 
 17- How could the giver know that the needer is really in need?
@@ -423,49 +424,52 @@ Anthony:
 
 ```
 Mamé:
-- The communication between the 2 parties should happen very smooth after the agreement is done (the giver accept to make the donation to the needed) it would be nice to give the opportunity to chat in private (but in 6 weeks time it's hard to implement this feature)
+- The communication between the 2 parties should take place very smoothly after the agreement, 
+   when the donor agrees to make the donation to the needer, it would be nice to give the opportunity to chat privately
+   (but having only 6 weeks, it will be difficult for the team to implement this feature).
 ```
 
 19- What problems should this application try to solve?
 
 ```
 Mamé:
-The giver can give the stuff that they don't use and the needer can use this stuff without paying
+Donors can give the stuff they don't use and those who need it can use this stuff without paying.
 ```
 
 20- Would you like to be able to save your search results?
 
 ```
 Heidi:
-- Of your own searched items? Maybe if you are logged in and the others can't see it.
+- Of your own searched items? Maybe if you are logged in and the others can't see it, then yes.
+  Otherwise not.
   But it could be useful to see if anyone is taking advantage of this system.
-  Let's say that one could not post more than 5 things he/she needs, but this implies
-  that the needed can post a message with what he/she needs
+  Let's say that one could not post more than 5 things he/she needs,
+  but this implies that the needed can post a message with what he/she needs.
 ```
 
-25- Do you want to pick your stuff via an organization to feel safe?
+25- Do you want to receive your things through an organization to feel safe?
 
 ```
 Rasha:
-- it is ok too , contact with the giver is ok, as well.
+- it is ok too, contact with the giver is ok as well.
 ```
 
-26- Do you think it's necessary to see the picture from the giver?
+26- Do you think it's necessary to see the picture of the giver?
 
 ```
 Mansor:
 - No.
 ```
 
-27- What does Just4Giving application means to you?
+27- What does Just4Giving application mean to you?
 
 ```
 Rudi:
-- I think it is a great application to connect the people in need and the popole want to give, for me it is a humanitarian project
+- I think it is a great application to connect people in need and people who want to give, for me it is a humanitarian project.
 ```
 
 
-28- Would like your personal contact information to be shared with the giver?
+28- Would you like to share your personal information with the giver?
 
 
 ```
@@ -473,14 +477,14 @@ Rita:
 - Only the necessary information for the first time.
 ```
 
-29- Would it be possible to write a short story explaining why you should be considered to get the item?
+29- Would it be possible to write a short story explaining why you should be considered eligible to get the item?
 
 ```
 Jamal:
 - Yes.
 ```
 
-30- Do you have a means of picking up the donated items or would you like them delivered to your address?
+30- Do you have the means to collect the donated items or would you like them to be delivered to your address?
 
 ```
 Sana:
@@ -493,7 +497,7 @@ Sana:
 
 ---
 
-- what kind of device normally do u use ?
+- what kind of device normally do u use?
 
 ```
 cellphone: 75%
@@ -505,7 +509,7 @@ both laptop and cellphone: 12.5%
 
 ---
 
-- what kind of apps do you like to use?
+- What kind of apps do you like to use?
 
 ```
 ios app: 37.5%
@@ -527,30 +531,30 @@ less graphic: 12.5%
 
 ---
 
-- what kind of login do you prefer?
+- What kind of login do you prefer?
 
 ```
 register with phone number: 0%
 user name and password: 50%
-log in with google account: 25%
-log in with facebook account: 0%
+log in with a Google account: 25%
+log in with Facebook account: 0%
 without log in: 12.5%
 Google or Facebook: 12.5%
 ```
 
 ---
 
-- how do you prefer to share your location?
+- How do you prefer to share your location?
 
 ```
 pin on google map: 50%
-written addres: 37.5%
+written address: 37.5%
 I prefer not to share my address: 12.5%
 ```
 
 ---
 
-- What kind of communication do you prefer to have in app?
+- What kind of communication do you prefer to have in the app?
 
 ```
 live chat: 62.5%
@@ -561,10 +565,10 @@ Mail: 12.5%
 
 ---
 
-- do you have other preference name to our app?
+- Do you have another preference name for our app?
 
 ```
-* No, but maybe you can do a more specific description beneath the title
+* No, but maybe you can write a more specific description under the title 
 * 4giv
 * Get4Free
 * Give Or Take
@@ -576,40 +580,39 @@ Mail: 12.5%
 - What features do you expect from our app?
 
 ```
-* Giving something for free
-* Categories of items
-* An effective way to find what's available on the platform
-(categories, search function), a way to make sure I'm not donating
- to people who're just going to sell it, and a way keep my privacy
-(eg, not giving my address)
+* Giving something for free.
+* Categories of items.
+* An effective way to find what's available on the platform.
+  (categories, search function), a way to make sure I'm not donating.
+  to people who're just going to sell it, and a way to protect my privacy
+  (eg, not giving my address).
 
-* See a list of people's needs, have the opportunity to chat directly
+* Being able to see a list of people's needs, to have the opportunity to chat directly.
 ```
 
 ---
 
-- is it okay for you to fill up a detailed description of the item you want to give, or do you think a photo is sufficient?
+- Is it okay for you to fill up a detailed description of the item you want to give, or do you think a photo is sufficient?
 
 ```
-* I think a photo is even better, because it is more descriptive of the state
-* I think it's better the photo and description
-* Description needed
-* It's better to give the description and condition of the item.
-* Photo should be enough,
-* Yes, like that people will know the real status of the item to give
+* I think a photo is even better because it is more descriptive of the state of the object.
+* I think it's better the photo and the description.
+* Description needed.
+* It's better to give the description and the condition of the item.
+* A photo should be enough.
+* Yes, so people will know the real state of the item to be given.
 ```
 
 ---
 
-- as a doner do you want to know who you are giving the item to or it does not really matter?
+- As a donor, do you want to know who you are giving the item to or it does not really matter?
 
 ```
-yes: 50%
-no : 50%
+Yes: 50%
+No : 50%
 
-* I don't want to know who, I wanna make
-sure someone's not making a profit on
-the items I'm giving a way
+* I don't want to know who receives the donated items, but I want to be
+   sure that someone is not making a profit from the objects I'm giving away.
 ```
 
 ---
@@ -617,8 +620,8 @@ the items I'm giving a way
 - Are you comfortable about showing your giving statistic (number of items you have given)?
 
 ```
-yes: 71%
-no: 29%
+Yes: 71%
+No: 29%
 ```
 
 ---
@@ -626,8 +629,8 @@ no: 29%
 - Do you prefer to donate to a certain age group or certain category (under 18 - over 65)(children, women,...)?
 
 ```
-yes: 40%
-no: 60%
+Yes: 40%
+No: 60%
 ```
 
 ---
@@ -635,12 +638,12 @@ no: 60%
 - Are you comfortable about sharing your exact geo-location on the posted item(s) or you prefer a general geo-location (like city, street only) and then the needer only will be able to contact you and get more detailed geo-location info?
 
 ```
-* Better contacted privately
-* General
-* General geo location
-* General information, I don't want the exact address of my house on the internet
-* i do not like never have to give my address, general geo location is fine
-* only general geo location
+* Better contacted privately.
+* General.
+* General geolocation.
+* General information, I don't want the exact address of my house on the internet.
+* I never like having to provide my address, general geolocation is fine 
+* Only general geolocation
 
 ```
 
@@ -649,8 +652,8 @@ no: 60%
 - Would you like to disclose your street address to the website?
 
 ```
-yes: 28.6%
-no: 71.4%
+Yes: 28.6%
+No: 71.4%
 ```
 
 ---
@@ -658,12 +661,12 @@ no: 71.4%
 - What kind of items you are able to donate?
 
 ```
-* Clothing, shoes, electronics,...
-* Clothes, toys, electronics
-* Clothes, shoes, bags, furnitures, sport equipment, toys, books.
-* Household items, clothes, shoes etc
-* Stuff I upgraded, if I buy a new keyboard I can give the old one away
-, coffee maker as well, some furniture sometimes
+* Clothing, shoes, electronics, etc.
+* Clothes, toys, electronics.
+* Clothes, shoes, bags, furniture, sports equipment, toys, books.
+* Household items, clothes, shoes etc.
+* Stuff I upgraded, if I buy a new keyboard I can give the old one away,
+  coffee maker as well, some furniture sometimes
 * Clothes, electric and electronic artefacts
 ```
 
@@ -672,65 +675,62 @@ no: 71.4%
 - Will you like to use our Just4Giving App as a medium to donate to the needy?
 
 ```
-yes: 100%
-no: 0%
+Yes: 100%
+No: 0%
 ```
 
 ---
 
-- How likely or often are you donate towards this cause?
+- How likely or often will you donate to this cause?
 
 ```
 * 1/week
-* Not really often
-* Approximately 3-4 times/year
-* between 1 and 6 times a year, I also tend to give a lot of stuff in good
-  condition away when moving to a new appartment
-* Monthly
+* Not really often.
+* Approximately 3-4 times/year.
+* Between 1 and 6 times a year, I also tend to give away a lot of goods
+  in good condition when I move to a new apartment, for example.
+* Monthly.
 ```
 
 ---
 
-- Did you perceive using Just4Giving App as an opportunity to make difference in life of people and also to help people in need?
+- Do you perceive using the Just4Giving App as an opportunity to make difference in the life of people and also to help people in need?
 
 ```
-* yes
-* yes
-* I see it more as a more ethical way to get rid of stuff that
-is it good condition but i do not need any more
-* I think it might be a good opportunity to give a second use to thing that  i do not need
+* Yes
+* I see it more as a more ethical way to get rid of stuff
+  that are in good condition but I no longer need.
+* I think it might be a good opportunity to give a second life to things I do not need anymore.
 
-```
-
----
-
-- our app may will request access to your local files to upload images ,how you feel about it?
-
-```
-* No problem
-* It's ok
-* It's okay
-* Ok
-* No problem, as long as it's justified
-* If it's a safety access, no problem
 ```
 
 ---
 
-- would you like to disclose your personal information or circumstances to clarify to the giver why you are more deserving of the item?
+- Our app may request access to your local files to upload images, how do you feel about it?
 
 ```
-yes: 33%
-no:  67%
+* No problem.
+* It's ok.
+* No problem, as long as it's justified.
+* If it's secure access, no problem.
 ```
 
 ---
 
-- do you want to know the condition of the item or it does not really matter since it is free?
+- Would you like to disclose your personal information or circumstances to clarify to the giver why you are more deserving of the item?
 
 ```
-yes: 100%
-no:  0%
+Yes: 33%
+No:  67%
+```
+
+---
+
+- Do you want to know the condition of the item or it does not really matter since it is free?
+
+```
+Yes: 100%
+No:  0%
 ```
 
 ---
@@ -738,13 +738,13 @@ no:  0%
 - Are you comfortable sharing your needing statistics (number of items you have received)?
 
 ```
-no: 50%
-yes: 50%
+No: 50%
+Yes: 50%
 
-* Depends if my profile on the app can
-easily be linked to social network profile
-and/or the real me. If it can't be linked,
-no problem
+* It depends if my profile on the app can
+easily be linked to a social network profile
+and/or to the real me. If it can't be linked,
+no problem.
 ```
 
 ---
@@ -753,8 +753,8 @@ no problem
 
 ```
 * Just by saying it.
-* Source of income
-* An explanation of my situation and also could be a picture showing the need
+* Source of income.
+* An explanation of my situation may suffice and an image showing my need could be used.
 ```
 
 ---
@@ -762,8 +762,8 @@ no problem
 - As a needer do you want to post your situation on a website?
 
 ```
-yes: 25%
-no:  75%
+Yes: 25%
+No:  75%
 ```
 
 ---
@@ -771,28 +771,27 @@ no:  75%
 - Are you receiving help from other organizations?
 
 ```
-yes: 50%
-no:  50%
+Yes: 50%
+No:  50%
 ```
 
 ---
 
-- Do you want to have a section on the website for posting your needs?
+- Do you want to have a section on the website to be able to post your needs?
 
 ```
-* No
-* Why not
-* Yes
-* Yes
+* No.
+* Why not.
+* Yes.
 ```
 
 ---
 
-- Will you be comfortable to use our app to surf for items you are in need of?
+- Will you be comfortable using our app to surf for items you are in need of?
 
 ```
-yes: 100%
-no:  0%
+Yes: 100%
+No:  0%
 ```
 
 ---
@@ -800,28 +799,28 @@ no:  0%
 - Is it suitable or convenient for you to contact and get in touch with the donor of the item(s) you need?
 
 ```
-yes: 75%
-no:  25%
+Yes: 75%
+No:  25%
 ```
 
 ---
 
-- Do you like your products to be personalized
+- Would you like your products to be personalized?
 
 ```
-yes: 66%
-no:  34%
+Yes: 66%
+No:  34%
 ```
 
 ---
 
-- what is your other suggestions to our app?
+- What are your other suggestions for our app?
 
 ```
-* Become user friendly and simple app.
-* Good idea.
-* Would be nice create a community, people will get to know better
-  and feel more comfortable in both side the giver and receiver
+* It should be user-friendly and simple.
+* Having a good idea.
+* It would be nice to create a community, people will get to know each other better.
+   They will feel more comfortable on both sides, both the donor and the giver. 
 ```
 
 ---
