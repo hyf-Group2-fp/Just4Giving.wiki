@@ -457,13 +457,33 @@ Mansor:
 
 27- What does Just4Giving application means to you?
 
-28- What suggestions do you have in mind to help us improve on our application?
+```
+Rudi:
+- I think it is a great application to connect the people in need and the popole want to give, for me it is a humanitarian project
+```
 
-29- Would like your personal contact information to be shared with the giver?
 
-30- Would it be possible to write a short story explaining why you should be considered to get the item?
+28- Would like your personal contact information to be shared with the giver?
 
-31- Do you have a means of picking up the donated items or would you like them delivered to your address?
+
+```
+Rita:
+- Only the necessary information for the first time.
+```
+
+29- Would it be possible to write a short story explaining why you should be considered to get the item?
+
+```
+Jamal:
+- Yes.
+```
+
+30- Do you have a means of picking up the donated items or would you like them delivered to your address?
+
+```
+Sana:
+- It will be great if they can be delivered to my address.
+```
 
 ---
 
