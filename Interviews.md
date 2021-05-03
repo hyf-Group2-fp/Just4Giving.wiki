@@ -103,7 +103,7 @@ Divya:
 
 ```
 Divya:
-- No
+- No.
 ```
 
 18- What kind of items are you able to donate?
