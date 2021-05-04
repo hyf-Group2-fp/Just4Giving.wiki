@@ -1,4 +1,5 @@
 ## Welcome to `Just4Giving`
+![Example screenshot](https://github.com/hyf-Group2-fp/Just4Giving/blob/main/img/just4giving.png)
 
 #### Just4Giving :
 
