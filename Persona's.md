@@ -2,7 +2,7 @@
 
 #### Giver :
 
-An adult (more than 30) living in Brussels, willing to help and impact the lives of others, who believes helping and giving back to the community. Someone that is looking to build a lasting relationship with the Needer.
+An adult (more than 30) living in Brussels, willing to help and impact the lives of others, who believes in helping and giving back to the community. Someone that is looking to build a lasting relationship with the Needer.
 
 - The person who wants to donate good(s).
 ![giver](https://cdn.jsdelivr.net/gh/hyf-Group2-fp/Just4Giving/img/Profile-Giver.png)
