@@ -3,6 +3,8 @@
 
 
 1- create a `.env` file notice it has no name only extension
+
+
 2- add the following info to your `.env` file 
 ```
 DB_NAME=just4giving
@@ -15,6 +17,10 @@ DB_PASSWORD=your mysql password
 
 if your connection is established correctly you should see all the tables have been created !!
 
+
 4- `nodemon index.js  in the root folder 
 
+
 Enjoy coding!!
+
+Samir
