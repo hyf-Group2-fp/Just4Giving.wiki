@@ -1,5 +1,7 @@
 ## Database  `mysql` 
-========
+---
+
+
 1- create a `.env` file notice it has no name only extension
 2- add the following info to your `.env` file 
 ```
