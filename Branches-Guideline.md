@@ -11,7 +11,7 @@ use Roman number `i,ii,ii,..` to name their branches
 
 `(check your branch number and name in the issues)`
 
-` in case of confusion ask `Divya (Front-End) & Bermarte(Baack-End)` 
+` in case of confusion` ask Divya (Front-End) & Bermarte(Back-End) 
 
 ```
 git branch `your branch number-your branch name`
