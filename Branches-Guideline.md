@@ -9,9 +9,11 @@ use number `1,2,3....` to name their branches.
 
 use Roman number `i,ii,ii,..` to name their branches
 
+`(check your branch number and name in the issues)` in case of confusion ask `Divya & Bermarte` 
+
 ```
 git branch `your branch number-your branch name`
-git checkout  `your branch name` // `(check your branch name in the issues)` in case of confusion ask `Dyvia & Bermarte` 
+git checkout  `your branch name` 
 git add .
 git commit -m 'message'
 git push --set-upstream origin `your branch name`
