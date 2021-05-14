@@ -19,6 +19,8 @@ if your connection is established correctly you should see all the tables have b
 
 `note` : `you will do this step only once to create your table if you do it again , your data will be gone and you will create the tables again!!!`
 
+`note` : please use the stable node version `14.xx.x` the version currently is `14.17.0`
+
 
 
 - 5- `nodemon index.js`  in the root folder 
