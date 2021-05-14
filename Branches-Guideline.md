@@ -15,10 +15,10 @@ use Roman number `i,ii,ii,..` to name their branches
 
 ```
 git branch `your branch number-your branch name`
-git checkout  `your branch name` 
+git checkout  `your branch number-your branch name` 
 git add .
 git commit -m 'message'
-git push --set-upstream origin `your branch name`
+git push --set-upstream origin `your branch number-your branch name`
 PR in GitHub => branch `develop`
 
 ```
