@@ -9,7 +9,7 @@ use number `1,2,3....` to name their branches.
 
 use Roman number `i,ii,ii,..` to name their branches
 
-`(check your branch number and name in the issues)` in case of confusion ask `Divya & Bermarte` 
+`(check your branch number and name in the issues)` in case of confusion ask `Divya (Front-End) & Bermarte(Baack-End)` 
 
 ```
 git branch `your branch number-your branch name`
