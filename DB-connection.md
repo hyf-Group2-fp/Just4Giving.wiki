@@ -13,12 +13,15 @@ DB_PASSWORD=your mysql password
 
 ```
 
-- 4- in the root folder of our project run `node api/scripts/sync.js`
+- 4- in the root folder of `just4giving` project run `node api/scripts/sync.js`.
 
-if your connection is established correctly you should see all the tables that have been created!!
+if your connection is established correctly you should see all the tables have been created!!
+
+`note` : `you will do this step only once to create your table if you do it again , your data will be gone and you will create the tables again!!!`
 
 
-- 4- `nodemon index.js`  in the root folder 
+
+- 5- `nodemon index.js`  in the root folder 
 
 
 Enjoy coding!!
