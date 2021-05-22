@@ -20,9 +20,9 @@ if your connection is established correctly you should see all the tables have b
 
 -seed script (create categories and dummy data): run `node api/scripts/seed.js`.
 
-`note` : `you will do this step only once to create your table if you do it again , your data will be gone and you will create the tables again!!!`
+`note`: `you will do this step only once to create your table if you do it again, your data will be gone and you will create the tables again!!!`
 
-`note` : please use the stable node version `14.xx.x` the version currently is `14.17.0`
+`note`: please use the stable node version `14.xx.x`, the current version is `14.17.0`
 
 
 
