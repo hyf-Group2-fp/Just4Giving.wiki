@@ -9,7 +9,8 @@
 ```
 DB_NAME=just4giving
 DB_USER=root
-DB_PASSWORD=your mysql password
+DB_PASSWORD=your_mysql_password
+JWT_SECRET=your_secret
 
 ```
 
