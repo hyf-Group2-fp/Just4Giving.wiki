@@ -1,11 +1,11 @@
 ## Database  `mysql` 
 ---
-- 1- create a database called `just4giving`
+- 1- Create a database called `just4giving`
 
-- 2- create a `.env` file, notice that it's a hidden file
+- 2- Create a `.env` file, notice that it's a hidden file
 
 
-- 3- add the following info to your `.env` file 
+- 3- Add the following info to your `.env` file 
 ```
 DB_NAME=just4giving
 DB_USER=root
@@ -14,9 +14,9 @@ JWT_SECRET=your_secret
 
 ```
 
-- 4- in the root folder of `just4giving` project run `node api/scripts/sync.js`.
+- 4- In the root folder of `just4giving` project run `node api/scripts/sync.js`.
 
-if your connection is established correctly you should see all the tables have been created!!
+If your connection is established correctly you should see all the tables have been created!!
 
 -seed script (create categories and dummy data): run `node api/scripts/seed.js`.
 
