@@ -4,7 +4,7 @@
 
 2- Creating categories pannel of the needer
 
-3- Checking goods image
+3- Checking goods images
 
 4- Creating the neder profile
 
