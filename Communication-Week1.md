@@ -72,7 +72,7 @@
 
 - Think also about geo-location, take the address.
 
-- use Wiki to organize all your project
+- Use Wiki to organize all your project
 
 ---
 
