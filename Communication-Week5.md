@@ -17,7 +17,7 @@
 
 ## Back-End:
 
-1- Deploy V2/V3 on Heroku
+1- Deployed V2/V3 on Heroku
 
 2- Review the logic flow of the routes
 
