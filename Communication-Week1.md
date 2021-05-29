@@ -8,7 +8,7 @@
 
 ##### Landing page :
 
-- it is important to include sign in , sign up.
+- it is important to include signin , sign up.
 
 - some information about the app and how people can help , who are the users (people in need).
 
