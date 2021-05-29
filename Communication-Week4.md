@@ -10,9 +10,9 @@
 
 5- Create Delete button on-click delete the cards and update database accordingly.
 
-6-  Create Edit button on-click edit the cards and update database accordingly.
+6- Create Edit button on-click edit the cards and update database accordingly.
 
-7-  Create Detail button on-click detail to see the cards summary.
+7- Create Detail button on-click detail to see the cards summary.
 
 ## UX/UI
 
