@@ -8,45 +8,45 @@
 
 ##### Landing page :
 
-- it is important to include signin , signup.
+- It is important to include signin , signup.
 
-- some information about the app and how people can help , who are the users (people in need).
+- Some information about the app and how people can help , who are the users (people in need).
 
-- it can includes also latest items without any giver personal information.
+- It can includes also latest items without any giver personal information.
 
 ##### Sign in :
 
-- is important to sign in in order to contact the user (giver) more privacy!! some people are really serious.
+- Is important to sign in in order to contact the user (giver) more privacy!! some people are really serious.
 
-- it is more secure and it will be better for the app to have more users .
+- It is more secure and it will be better for the app to have more users .
 
 ##### Languages section :
 
-- it is very good idea , but we can put it down on the user stories if we have time we will do it!!
+- It is very good idea , but we can put it down on the user stories if we have time we will do it!!
 
 ##### Main goal :
 
-- our main goal should be a working app , that app is not easy it will take a lot of time.
+- Our main goal should be a working app , that app is not easy it will take a lot of time.
 
 ##### UX/UI :
 
-- it is up to you `Anisya` , but it is really a great idea to have a wireframe or sketch for the app , it is cheap and easy to create and it will help us to see the final design , give some suggestions. (note: you can use our ideas in the Figma file and organize them if you think they are useful).
+- It is up to you `Anisya` , but it is really a great idea to have a wireframe or sketch for the app , it is cheap and easy to create and it will help us to see the final design , give some suggestions. (note: you can use our ideas in the Figma file and organize them if you think they are useful).
 
 ##### Front-End :
 
-- you can decide the technology you would like to use , but since you don't have a good experience with React and since `Bermarte` and I not working on the front-end ,it will be difficult to use it ,   better to use Vanilla JavaScript. `Bermarte` will be mentoring the front-end and in case you blocked `Samir` will be helping too.
+- You can decide the technology you would like to use , but since you don't have a good experience with React and since `Bermarte` and I not working on the front-end ,it will be difficult to use it ,   better to use Vanilla JavaScript. `Bermarte` will be mentoring the front-end and in case you blocked `Samir` will be helping too.
 
 ##### back-end :
 
-- sure we will use node.js , express . it shouldn't be a problem.
+- Sure we will use node.js , express . it shouldn't be a problem.
 
-- for the database , I think using `SQLite` is not ideal , maybe using `MySQL` , or `postgreSQL`.
+- For the database , I think using `SQLite` is not ideal , maybe using `MySQL` , or `postgreSQL`.
 
 - `Samir` will do the database and will be mentoring the back-end.
 
 ##### DevOps :
 
-- we will deploy on Heroku , `Samir` will be responsible for testing and continuous deployment.
+- We will deploy on Heroku , `Samir` will be responsible for testing and continuous deployment.
 
 ---
 
