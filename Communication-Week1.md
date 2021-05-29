@@ -93,15 +93,15 @@
 - Migrants
 - New comers
 - Kids under age 18
--
+
 
 ##### Catagories:
 
 ##### User interview :
 
-- contact with some organizations to ask for a feedback (Peyman)
+- Contact with some organizations to ask for a feedback (Peyman)
 - KringloopWinkel Okazi
 - UNHCR Belgium
 - Offline updated contains service for people who don't have internet connection
 - The app contains should be updated without internet connection
-- contact the organization to get updated information
+- Contact the organization to get updated information
