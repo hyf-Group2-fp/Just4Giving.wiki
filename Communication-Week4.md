@@ -1,8 +1,8 @@
 ## Front-End:
 
-1- Create the user login/logout page for the users
+1- Create login/logout page for the users
 
-2- Create the giver's/needer's signup update page
+2- Create giver's/needer's signup update page
 
 3- create a good form on the landing page
 
