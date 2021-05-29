@@ -8,15 +8,15 @@
 
 ##### Landing page :
 
-- It is important to include signin , signup.
+- It is important to include sign-in , sign-up.
 
 - Some information about the app and how people can help , who are the users (people in need).
 
 - It can includes also latest items without any giver personal information.
 
-##### Sign in :
+##### Sign-in :
 
-- Is important to sign in in order to contact the user (giver) more privacy!! some people are really serious.
+- Is important to sign-in in order to contact the user (giver) more privacy!! some people are really serious.
 
 - It is more secure and it will be better for the app to have more users .
 
