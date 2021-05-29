@@ -1,7 +1,10 @@
 
-[Link sequelize](https://sequelize.org/master/manual/model-querying-basics.html#simple-insert-queries 
+1-  [sequelize](https://sequelize.org/master/manual/model-querying-basics.html#simple-insert-queries 
 
-https://getbootstrap.com/docs/4.1/getting-started/introduction
+2- https://getbootstrap.com/docs/4.1/getting-started/introduction
 
-https://uxdesign.cc/glassmorphism-in-user-interfaces-1f39bb1308c9
+3- https://uxdesign.cc/glassmorphism-in-user-interfaces-1f39bb1308c9
 
+4- [Sending Emails with Node.js](https://www.youtube.com/watch?v=5rJNSUeBjIo)
+
+5- [Node JS Image Resize Before Saving || Sharp](https://www.youtube.com/watch?v=n-AuBy-z4_A)
