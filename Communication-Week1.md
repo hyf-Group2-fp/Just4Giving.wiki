@@ -68,7 +68,7 @@
 
 - The logo is good, the solidarity feel is appears from the logo but maybe the font could be smaller.
 
-- make different logo versions , the logo need to be good even for very small size 16 px (normal small logo).
+- Make different logo versions , the logo need to be good even for very small size 16 px (normal small logo).
 
 - Think also about geo-location, take the address.
 
