@@ -12,7 +12,7 @@
 
 6-  Create Edit button on-click edit the goods and update database accordingly.
 
-7-  Create Detail button on-click detail and see the goods summary.
+7-  Create Detail button on-click detail to see the goods summary.
 
 ## UX/UI
 
