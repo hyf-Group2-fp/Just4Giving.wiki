@@ -34,7 +34,7 @@ A collection of user stories you can choose from.
 
 #### Edit Post(s):
 
-- As a user (giver) I want to be able to edit my post(s) to make it/them more accurate.
+- As a user (giver) I want to be able to edit my post(s)when good(s)is(are)added in order to update the posted goods.
 
 #### Delete Post(s):
 
