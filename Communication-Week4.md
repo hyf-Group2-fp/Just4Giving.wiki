@@ -19,4 +19,15 @@
 
 ## Back-End:
 
+1- Create route to get/put goods for a single giver
+
+2- Update database by creating seeds like users, goods and categories.
+
+3- Create route to get/post/put/delete a good giver
+
+4- Create route to post/get/update categories
+
+5- Create login page/authentication for the users
+
+6- Check if the backend does data validation.
  
