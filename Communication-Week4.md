@@ -25,7 +25,7 @@
 
 3- Create route to get/post/put/delete a good giver
 
-4- Create route to post/get/update categories
+4- Create route to get/post/update/delete categories
 
 5- Create login page/authentication for the users
 
