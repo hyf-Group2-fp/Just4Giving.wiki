@@ -2,18 +2,18 @@
 
 1- Making sure the needer contact the giver
 
-2- Creating categories pannel of the needer
+2- Creating categories panel of the needer
 
 3- Checking goods images
 
-4- Creating the neder profile
+4- Creating the needer profile
 
 5- Creating the about and contact us page
 
 
 ## UX/UI
 
-1- Reviewing figman file.
+1- Reviewing figma file.
 
 ## Back-End:
 
