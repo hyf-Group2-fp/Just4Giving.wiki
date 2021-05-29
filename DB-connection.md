@@ -16,7 +16,7 @@ JWT_SECRET=your_secret
 
 - 4- In the root folder of `just4giving` project run `node api/scripts/sync.js`.
 
-If your connection is established correctly you should see all the tables have been created!!
+If your connection is established correctly you should see all the tables that have been created!!
 
 -seed script (create categories and dummy data): run `node api/scripts/seed.js`.
 
