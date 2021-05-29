@@ -8,11 +8,11 @@
 
 4- Create Update button on-click fitch data to the form and update it through the form, update database accordingly.
 
-5- Create Delete button on-click delete the goods and update database accordingly.
+5- Create Delete button on-click delete the cards and update database accordingly.
 
-6-  Create Edit button on-click edit the goods and update database accordingly.
+6-  Create Edit button on-click edit the cards and update database accordingly.
 
-7-  Create Detail button on-click detail to see the goods summary.
+7-  Create Detail button on-click detail to see the cards summary.
 
 ## UX/UI
 
