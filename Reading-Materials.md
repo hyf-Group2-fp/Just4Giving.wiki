@@ -1,1 +1,2 @@
-Reading
+
+Readinghttps://sequelize.org/master/manual/model-querying-basics.html#simple-insert-queries
