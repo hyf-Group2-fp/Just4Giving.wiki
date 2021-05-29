@@ -1,2 +1,2 @@
 
-Readinghttps://sequelize.org/master/manual/model-querying-basics.html#simple-insert-queries
+[Reading](https://sequelize.org/master/manual/model-querying-basics.html#simple-insert-queries)
