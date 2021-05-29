@@ -5,7 +5,7 @@
 
 ## Front-End:
 
-1- there is already a lot of information about sign in and sign out in the boilerplate repo
+1- there is already a lot of information about sign-in and sign-out in the boilerplate repo
 
 2- Front-End so far good to go 
 
