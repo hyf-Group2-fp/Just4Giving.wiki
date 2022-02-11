@@ -99,7 +99,7 @@
 
 ##### User interview :
 
-- Contact with some organizations to ask for a feedback (Peyman)
+- Contact with some organizations to ask for a feedback
 - KringloopWinkel Okazi
 - UNHCR Belgium
 - Offline updated contains service for people who don't have internet connection
